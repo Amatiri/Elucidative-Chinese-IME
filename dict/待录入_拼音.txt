@@ -1,13 +1,3 @@
-鄚 mk4
-蓇 gu1
-葰 jp4
-鄑 zi1
-蒄 gr1
-棽 if1
-棽 uf1
-棫 yu4
-椓 vo2
-椑 bz1
 𬃊 vi4
 棪 yj3
 楗 jm4
@@ -31,7 +21,6 @@
 筥 ju3
 傃 su4
 舾 xi1
-畬 yu2
 䐃 jp4
 腙 zs1
 腒 ju1
@@ -55,7 +44,6 @@
 扊 yj3
 媂 di4
 矞 yu4
-𫘨 ti2
 缐 xm4
 骙 kv2
 瑝 hd2
@@ -83,7 +71,6 @@
 䣘 th2
 暕 jm3
 鹍 kp1
-暅 gg4
 跱 vi4
 蜐 jx2
 嵲 nx4
@@ -123,7 +110,6 @@
 禔 vi1
 禘 di4
 谫 jm3
-愍 mn3
 嫄 yr2
 媱 yk2
 𫘪 yr2
@@ -164,7 +150,6 @@
 鲖 ts2
 鲘 hb4
 𬶐 vk4
-𩽾 oj1
 獍 j;4
 飗 lq2
 瘕 jw3
@@ -235,7 +220,6 @@
 璥 j;3
 擐 hr4
 鄹 zb1
-薳 wz3
 蕗 lu4
 薢 xx4
 橞 hv4
@@ -266,7 +250,6 @@
 熻 xi1
 燏 yu4
 濋 iu3
-澪 l;2
 澽 ju4
 澴 hr2
 澭 ys1
@@ -346,7 +329,6 @@
 鳣 vj1
 糵 nx4
 鹴 ud1
-龢 he2
 亹 wz3
 籥 yt4
 𫚭 lx4

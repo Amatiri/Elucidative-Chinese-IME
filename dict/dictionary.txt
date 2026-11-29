@@ -389,6 +389,7 @@
 别 bx4d
 陂 bz1b
 杯 bz1m
+椑 bz1ms
 鹎 bz1n
 背 bz1r
 卑 bz1s
@@ -1430,6 +1431,7 @@
 埂 gg3t
 鲠 gg3y
 更 gg4r
+暅 gg4rh
 冮 gh1b
 刚 gh1d
 缸 gh1f
@@ -1558,6 +1560,7 @@
 棍 gp4m
 官 gr1b
 莞 gr1c
+蒄 gr1cd
 关 gr1d
 冠 gr1dc
 观 gr1j
@@ -1611,6 +1614,7 @@
 供 gs4r
 皋 gu1b.u
 菇 gu1c
+蓇 gu1cr
 轱 gu1cs
 菰 gu1cz
 軱 gu1c;
@@ -1629,7 +1633,6 @@
 箍 gu1zu
 谷 gu3b
 穀 gu3b.
-贾 gu3bx
 毂 gu3c
 羖 gu3h
 蛄 gu3i
@@ -1649,6 +1652,7 @@
 汩 gu3u
 鼓 gu3v
 罟 gu3w
+贾 gu3x
 诂 gu3y
 痼 gu4b
 固 gu4g
@@ -1801,6 +1805,7 @@
 龁 he2n
 貉 he2q
 何 he2r
+龢 he2rh
 曷 he2rl
 纥 he2s
 河 he2u
@@ -2262,6 +2267,7 @@
 郴 if1b
 嗔 if1k
 瞋 if1m
+棽 if1mj
 𬘭 if1s
 抻 if1u
 琛 if1w
@@ -2926,6 +2932,7 @@
 筠 jp1z
 郡 jp4b
 菌 jp4c
+葰 jp4cr
 竣 jp4d
 焌 jp4h
 骏 jp4m
@@ -3148,13 +3155,13 @@
 恝 jw2x
 袷 jw2y
 甲 jw35
-贾 jw3b
 斝 jw3d
 钾 jw3j
 槚 jw3m
 假 jw3r
 胛 jw3rj
 岬 jw3u
+贾 jw3x
 稼 jw4h
 驾 jw4m
 架 jw4ml
@@ -4132,6 +4139,7 @@
 夌 l;2t
 坽 l;2tr
 泠 l;2u
+澪 l;2ui
 崚 l;2ut
 舲 l;2v
 玲 l;2w
@@ -4334,6 +4342,7 @@
 峁 mk3u
 泖 mk3um
 贸 mk4b
+鄚 mk4bc
 茂 mk4c
 芼 mk4cm
 帽 mk4j
@@ -4394,6 +4403,7 @@
 抿 mn3um
 闵 mn3w
 悯 mn3x
+愍 mn3xu
 鳘 mn3y
 摸 mo1u
 无 mo24.u
@@ -4822,8 +4832,9 @@
 垵 oj1t
 峖 oj1u
 谙 oj1y
+𩽾 oj1yb
+鮟 oj1yb.
 韽 oj1yj
-鮟 oj1y;
 雸 oj2i
 啽 oj2k
 儑 oj2r
@@ -6145,7 +6156,8 @@
 荑 ti2c
 题 ti2i
 啼 ti2k
-騠 ti2m
+𫘨 ti2m
+騠 ti2m.
 鹈 ti2n
 缇 ti2s
 绨 ti2sd
@@ -6493,6 +6505,7 @@
 燊 uf1h
 呻 uf1k
 糁 uf1m
+棽 uf1mj
 𬳽 uf1mx
 娠 uf1n
 甡 uf1q
@@ -7197,6 +7210,7 @@
 着 vo2m
 著 vo2m.c
 箸 vo2m.z
+椓 vo2mu
 𬸦 vo2n
 晫 vo2r
 斫 vo2s
@@ -7550,7 +7564,9 @@
 苇 wz3c
 萎 wz3ch
 𫇭 wz3cl
+芛 wz3cy
 芟 wz3cy.
+薳 wz3c;
 廆 wz3g
 委 wz3h
 炜 wz3hw
@@ -8991,6 +9007,7 @@
 俞 yu2rd
 腴 yu2rf
 禺 yu2t
+畬 yu2tr
 渔 yu2u
 揄 yu2ud
 馀 yu2um
@@ -9046,6 +9063,7 @@
 喻 yu4kr
 鬻 yu4kv
 驭 yu4m
+棫 yu4mg
 阈 yu4mh
 彧 yu4mi
 妪 yu4n
@@ -9173,6 +9191,7 @@
 脏 zh4r
 资 zi1b
 赀 zi1bc
+鄑 zi1bj
 辎 zi1c
 兹 zi1d
 锱 zi1j

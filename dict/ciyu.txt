@@ -292,6 +292,7 @@
 调度 dcdu
 调查 dcia
 凋零 dcl;
+掉落 dclo
 调研 dcyj
 ’ ddy
 ‘ ddz
@@ -398,6 +399,7 @@
 独立 duli
 肚腩 dunj3
 读取 duqu
+堵塞 duse
 独体字 dutiz
 》 duy
 读音 duyn
@@ -851,6 +853,7 @@
 ɜ iee
 ə ies
 沉默 ifmo
+沉重 ifvs
 城邦 igbh1
 承担 igdj
 程度 igdu4
@@ -1861,6 +1864,7 @@
 条约 tcyt1
 特别 tebx
 特朗普 telhp
+疼痛 tgts
 醍醐灌顶 thgd tihugrd
 ∨ tho4 txwj
 汤汁 thvi

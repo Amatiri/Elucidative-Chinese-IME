@@ -135,6 +135,7 @@
 必 bi44
 陛 bi4b
 邲 bi4bb
+皕 bi4be
 赑 bi4bm
 痹 bi4bt
 毖 bi4bx
@@ -735,6 +736,7 @@
 荻 di2c
 𬱖 di2i
 镝 di2j
+觌 di2jm
 嘀 di2k
 籴 di2m
 嫡 di2n
@@ -989,6 +991,7 @@
 度 du4g
 蠹 du4i
 镀 du4j
+𬭊 du4jm
 杜 du4m
 妒 du4n
 肚 du4r
@@ -1101,6 +1104,7 @@
 风 fg1p
 砜 fg1s
 峰 fg1u
+崶 fg1uc
 沣 fg1uf
 沨 fg1up
 冯 fg2b
@@ -1296,6 +1300,7 @@
 菲 fz3c
 蜚 fz3i
 榧 fz3m
+棐 fz3mf
 匪 fz3o
 斐 fz3w
 悱 fz3x
@@ -1702,6 +1707,7 @@
 炅 gv4r
 鳜 gv4y
 跪 gv4z
+筀 gv4zt
 瓜 gw12
 刮 gw1d
 呱 gw1k
@@ -1870,6 +1876,7 @@
 崡 hj2uc
 汗 hj2ug
 浛 hj2uk
+嵅 hj2ux
 韩 hj2w
 琀 hj2wk
 蔊 hj3c
@@ -2028,6 +2035,7 @@
 弘 hs2g
 虹 hs2i
 𫟹 hs2j
+𬭎 hs2jb
 吰 hs2k
 闳 hs2m
 鸿 hs2n
@@ -2148,6 +2156,7 @@
 恚 hv4xg
 惠 hv4xs
 诲 hv4y
+翙 hv4ys
 讳 hv4yw
 花 hw1c
 哗 hw1k
@@ -2860,6 +2869,7 @@
 毽 jm4mj
 槛 jm4mm
 间 jm4mr
+楗 jm4my
 牮 jm4n
 件 jm4r
 健 jm4rj
@@ -3603,6 +3613,7 @@
 凉 ld2b
 凉 ld2b.k
 莨 ld2c
+辌 ld2cj
 粮 ld2m
 粱 ld2md
 椋 ld2mj
@@ -4800,7 +4811,8 @@
 堨 oe4th
 饿 oe4u
 扼 oe4uc
-搤 oe4um.d
+搤 oe4uc.y
+崿 oe4uk
 恶 oe4x
 愕 oe4xk
 鳄 oe4y
@@ -5362,6 +5374,7 @@
 桤 qi1mu
 妻 qi1n
 欺 qi1q
+欹 qi1qd
 缉 qi1s
 漆 qi1u
 沏 qi1ud
@@ -6272,6 +6285,7 @@
 舔 tm3k
 栝 tm3m
 腆 tm3r
+晪 tm3rd
 町 tm3t
 淟 tm3u
 忝 tm3x
@@ -6922,6 +6936,7 @@
 磔 ve2s
 折 ve2u
 谪 ve2y
+詟 ve2yl
 赭 ve3i
 锗 ve3j
 啫 ve3k
@@ -7107,6 +7122,7 @@
 觯 vi4k
 桎 vi4m
 骘 vi4mb
+𬃊 vi4mc
 栉 vi4mj
 梽 vi4mx
 鸷 vi4n
@@ -7709,6 +7725,7 @@
 嚱 xi1k;
 釐 xi1l
 析 xi1m
+睎 xi1mj
 栖 xi1mk
 樨 xi1ms
 粞 xi1mx
@@ -8348,6 +8365,7 @@
 旖 yi3f
 扆 yi3h
 蚁 yi3i
+𫖮 yi3iq
 钇 yi3j
 椅 yi3m
 𬺈 yi3n
@@ -8714,6 +8732,7 @@
 蝘 yj3i
 䶮 yj3l
 眼 yj3m
+棪 yj3mh
 𬸘 yj3n
 俨 yj3r
 偃 yj3ro
@@ -8817,6 +8836,7 @@
 银 yn2j
 吟 yn2k
 龈 yn2n
+龂 yn2nj
 狺 yn2q
 硍 yn2s
 垠 yn2t

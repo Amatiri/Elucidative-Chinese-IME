@@ -42,6 +42,7 @@
 ⺈ bdkt
 丷 bdm
 冖 bdp
+本地 bfdi
 本来 bfll
 本身 bfuf
 本质 bfvi
@@ -855,6 +856,8 @@
 沉默 ifmo
 沉重 ifvs
 城邦 igbh1
+承包 igbk1
+城堡 igbk3
 承担 igdj
 程度 igdu4
 城郊 igjc1
@@ -957,6 +960,7 @@
 境遇 j;yu4
 脚本 jcbf
 教材 jccl2
+角度 jcdu
 交互 jchu
 教科书 jckeu
 交流 jclq
@@ -1863,6 +1867,7 @@
 跳跃 tcyt
 条约 tcyt1
 特别 tebx
+特点 tedm
 特朗普 telhp
 疼痛 tgts
 醍醐灌顶 thgd tihugrd

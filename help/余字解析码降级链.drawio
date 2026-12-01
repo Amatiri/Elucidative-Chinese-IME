@@ -1,6 +1,6 @@
 <mxfile host="Electron" agent="draw.io">
   <diagram id="jieshu-yuyin-chain" name="余字解析码降级链">
-    <mxGraphModel dx="1176" dy="1031" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="960" pageHeight="1227" background="#fdfaf4" math="0" shadow="0">
+    <mxGraphModel dx="682" dy="598" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="960" pageHeight="1080" background="#fdfaf4" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -14,79 +14,61 @@
           <mxGeometry height="86" width="184" x="752" y="60" as="geometry" />
         </mxCell>
         <mxCell id="n4" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#fdfaf4;strokeColor=#b33a2e;strokeWidth=1.5;fontStyle=1;arcSize=22;" value="余字音异且易读" vertex="1">
-          <mxGeometry height="35" width="164" x="24" y="170" as="geometry" />
+          <mxGeometry height="35" width="164" x="24" y="178" as="geometry" />
         </mxCell>
         <mxCell id="n5" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#fdfaf4;strokeColor=#b33a2e;strokeWidth=1.5;fontStyle=1;arcSize=22;" value="余集合音似或难读&lt;br&gt;（不成字 = 难读）" vertex="1">
           <mxGeometry height="52" width="216" x="492" y="170" as="geometry" />
         </mxCell>
-        <mxCell id="n6" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#5a4e44;dashed=1;dashPattern=5 3;" value="取首选&lt;span style=&quot;color: light-dark(rgb(255, 51, 51), rgb(211, 204, 199));&quot;&gt;余音&lt;/span&gt;&lt;br&gt;多个余音取常用余音&lt;br&gt;空闲 → 取之 ✓" vertex="1">
-          <mxGeometry height="69" width="164" x="24" y="236" as="geometry" />
+        <mxCell id="n6" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#5a4e44;dashed=1;dashPattern=5 3;" value="取首选&lt;span style=&quot;color: light-dark(rgb(255, 51, 51), rgb(211, 204, 199));&quot;&gt;余音&lt;/span&gt;&lt;br&gt;多个余音取常用余音&lt;br&gt;空闲 → 取之" vertex="1">
+          <mxGeometry height="69" width="164" x="24" y="245" as="geometry" />
         </mxCell>
         <mxCell id="n7" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;" value="取余部&lt;br&gt;进入 (A)/(B) 整棵子树" vertex="1">
-          <mxGeometry height="52" width="164" x="24" y="349" as="geometry" />
+          <mxGeometry height="52" width="164" x="24" y="348" as="geometry" />
         </mxCell>
-        <mxCell id="n8" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#5a4e44;dashed=1;dashPattern=5 3;" value="次选余音&lt;br&gt;限多音余字" vertex="1">
-          <mxGeometry height="52" width="164" x="24" y="445" as="geometry" />
-        </mxCell>
-        <mxCell id="n9" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#2c241e;strokeColor=none;fontColor=#fdfaf4;fontStyle=1;" value="余字解析码失效&lt;br&gt;之后才轮到全局兜底&lt;br&gt;e → ;" vertex="1">
-          <mxGeometry height="69" width="164" x="24" y="541" as="geometry" />
+        <mxCell id="n8" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#5a4e44;dashed=1;dashPattern=5 3;strokeWidth=1.5;" value="次选余音（限多音余字）" vertex="1">
+          <mxGeometry height="44" width="476" x="232" y="898" as="geometry" />
         </mxCell>
         <mxCell id="n10" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;" value="取余部" vertex="1">
-          <mxGeometry height="35" width="150" x="525" y="256" as="geometry" />
+          <mxGeometry height="35" width="150" x="525" y="254" as="geometry" />
         </mxCell>
         <mxCell id="n11" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#efe7da;strokeColor=#8a7d70;fontStyle=1;arcSize=22;" value="(A) 余字合体 / 不成字" vertex="1">
           <mxGeometry height="35" width="216" x="232" y="345" as="geometry" />
         </mxCell>
-        <mxCell id="n12" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;" value="结构特殊规则（规则 3）&lt;br&gt;条件成立且码空闲 →&lt;br&gt;取余字上（左）部 ✓" vertex="1">
-          <mxGeometry height="69" width="216" x="232" y="411" as="geometry" />
+        <mxCell id="n12" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;" value="结构特殊规则（规则 3）&lt;br&gt;条件成立且码空闲 →&lt;br&gt;取余字上（左）部" vertex="1">
+          <mxGeometry height="62" width="216" x="232" y="408" as="geometry" />
         </mxCell>
-        <mxCell id="n13" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;" value="&lt;span style=&quot;color: light-dark(rgb(255, 51, 51), rgb(211, 204, 199));&quot;&gt;余部首传递&lt;/span&gt;（规则 1）&lt;br&gt;余字成字（合体）且码空闲 →&lt;br&gt;取部首码，表外取初码 ✓" vertex="1">
-          <mxGeometry height="69" width="216" x="232" y="524" as="geometry" />
+        <mxCell id="n13" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;" value="&lt;span style=&quot;color: light-dark(rgb(255, 51, 51), rgb(211, 204, 199));&quot;&gt;余部首传递&lt;/span&gt;（规则 1）&lt;br&gt;余字成字（合体）且码空闲 →&lt;br&gt;取部首码，表外取初码" vertex="1">
+          <mxGeometry height="62" width="216" x="232" y="498" as="geometry" />
         </mxCell>
-        <mxCell id="n14" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;" value="一般余集合选取（规则 2）&lt;br&gt;逐部件：别码 → 易读 → 音似&lt;br&gt;取到空闲码 ✓" vertex="1">
-          <mxGeometry height="69" width="216" x="232" y="637" as="geometry" />
+        <mxCell id="n14" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;" value="一般余集合选取（规则 2）&lt;br&gt;逐部件：别码 → 易读 → 音似&lt;br&gt;取到空闲码" vertex="1">
+          <mxGeometry height="62" width="216" x="232" y="588" as="geometry" />
         </mxCell>
         <mxCell id="n15" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;" value="递归嵌套再拆一层&lt;br&gt;独体部件 → 复用 (B) 整支" vertex="1">
-          <mxGeometry height="69" width="216" x="232" y="750" as="geometry" />
+          <mxGeometry height="46" width="216" x="232" y="678" as="geometry" />
         </mxCell>
         <mxCell id="n16" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;" value="逐步放开要求&lt;br&gt;音似性 / 单笔画 / 现代字形" vertex="1">
-          <mxGeometry height="52" width="216" x="232" y="863" as="geometry" />
+          <mxGeometry height="44" width="216" x="232" y="754" as="geometry" />
         </mxCell>
-        <mxCell id="n17" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#5a4e44;dashed=1;dashPattern=5 3;" value="首选余音&lt;br&gt;空闲 → 取之 ✓" vertex="1">
-          <mxGeometry height="52" width="216" x="232" y="959" as="geometry" />
-        </mxCell>
-        <mxCell id="n18" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#5a4e44;dashed=1;dashPattern=5 3;" value="次选余音&lt;br&gt;限多音余字" vertex="1">
-          <mxGeometry height="52" width="216" x="232" y="1055" as="geometry" />
-        </mxCell>
-        <mxCell id="n19" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#2c241e;strokeColor=none;fontColor=#fdfaf4;fontStyle=1;" value="余字解析码失效&lt;br&gt;之后才轮到全局兜底 e → ;" vertex="1">
-          <mxGeometry height="52" width="216" x="232" y="1151" as="geometry" />
+        <mxCell id="n17" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#5a4e44;dashed=1;dashPattern=5 3;" value="首选余音&lt;br&gt;空闲 → 取之" vertex="1">
+          <mxGeometry height="38" width="216" x="232" y="828" as="geometry" />
         </mxCell>
         <mxCell id="n20" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#efe7da;strokeColor=#8a7d70;fontStyle=1;arcSize=22;" value="(B) 余字独体" vertex="1">
           <mxGeometry height="35" width="216" x="492" y="345" as="geometry" />
         </mxCell>
-        <mxCell id="n21" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;" value="独体字余字拆分 ①②③&lt;br&gt;（规则 4）&lt;br&gt;可拆且码空闲 → 取码 ✓" vertex="1">
-          <mxGeometry height="69" width="216" x="492" y="411" as="geometry" />
+        <mxCell id="n21" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;" value="独体字余字拆分 ①②③&lt;br&gt;（规则 4）&lt;br&gt;可拆且码空闲 → 取码" vertex="1">
+          <mxGeometry height="62" width="216" x="492" y="408" as="geometry" />
         </mxCell>
-        <mxCell id="n22" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#5a4e44;dashed=1;dashPattern=5 3;" value="首选余音&lt;br&gt;空闲 → 取之 ✓" vertex="1">
-          <mxGeometry height="52" width="216" x="492" y="524" as="geometry" />
+        <mxCell id="n22" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#5a4e44;dashed=1;dashPattern=5 3;" value="首选余音&lt;br&gt;空闲 → 取之" vertex="1">
+          <mxGeometry height="62" width="216" x="492" y="498" as="geometry" />
         </mxCell>
-        <mxCell id="n23" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;" value="④ 余音被占时次选&lt;br&gt;非部首字代替 / 大形取 d&lt;br&gt;参考繁体等其他字形扩 ②&lt;br&gt;成功 → 取码 ✓" vertex="1">
-          <mxGeometry height="86" width="216" x="492" y="620" as="geometry" />
-        </mxCell>
-        <mxCell id="n24" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#5a4e44;dashed=1;dashPattern=5 3;" value="次选余音&lt;br&gt;限多音余字" vertex="1">
-          <mxGeometry height="52" width="216" x="492" y="750" as="geometry" />
-        </mxCell>
-        <mxCell id="n25" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#2c241e;strokeColor=none;fontColor=#fdfaf4;fontStyle=1;" value="余字解析码失效&lt;br&gt;之后才轮到全局兜底 e → ;" vertex="1">
-          <mxGeometry height="52" width="216" x="492" y="846" as="geometry" />
+        <mxCell id="n23" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;" value="④ 余音被占时次选&lt;br&gt;非部首字代替 / 大形取 d&lt;br&gt;参考繁体等其他字形扩 ②&lt;br&gt;成功 → 取码" vertex="1">
+          <mxGeometry height="82" width="216" x="492" y="588" as="geometry" />
         </mxCell>
         <mxCell id="n26" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#efe7da;strokeColor=#8a7d70;fontStyle=1;arcSize=22;" value="(C) 余集合是单笔画" vertex="1">
           <mxGeometry height="35" width="184" x="752" y="345" as="geometry" />
         </mxCell>
-        <mxCell id="n27" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;" value="余单笔画处理（规则 5）&lt;br&gt;（「一」亦视作笔画，不成字）&lt;br&gt;该笔画取为副码&lt;br&gt;（部首次码）&lt;br&gt;例：系 xi4sp / ji4sp ✓" vertex="1">
-          <mxGeometry height="103" width="184" x="752" y="411" as="geometry" />
-        </mxCell>
-        <mxCell id="n28" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=12;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#5a4e44;" value="&lt;b&gt;读图&lt;/b&gt;&lt;br&gt;每框一档，「✓」即取码成功&lt;br&gt;箭头上的字 = 降级条件&lt;br&gt;虚线框 = 余音档&lt;br&gt;朱红箭头 = 跳转 / 复用另一支&lt;br&gt;金色虚线 = 链外补则&lt;br&gt;「规则 N」= 余部综合规则第 N 条" vertex="1">
-          <mxGeometry height="150" width="184" x="752" y="578" as="geometry" />
+        <mxCell id="n27" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;" value="余单笔画处理（规则 5）&lt;br&gt;（「一」亦视作笔画，不成字）&lt;br&gt;该笔画取为副码&lt;br&gt;（部首次码）&lt;br&gt;例：系 xi4sp / ji4sp" vertex="1">
+          <mxGeometry height="103" width="184" x="752" y="410" as="geometry" />
         </mxCell>
         <mxCell id="n29" edge="1" parent="1" source="n2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0;exitY=0.4;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="n4" value="">
           <mxGeometry relative="1" as="geometry">
@@ -113,17 +95,18 @@
         <mxCell id="n33" edge="1" parent="1" source="n6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="n7" value="被占">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="n34" edge="1" parent="1" source="n7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="n8" value="余部失效（候选取尽）">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="n35" edge="1" parent="1" source="n8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="n9" value="仍失败">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="n36" edge="1" parent="1" source="n7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#b33a2e;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="n10" value="">
+        <mxCell id="n34" edge="1" parent="1" source="n7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="n8" value="余部失效（候选取尽）">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="208" y="375" />
-              <mxPoint x="208" y="273.5" />
+              <mxPoint x="106" y="920" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n36" edge="1" parent="1" source="n7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#b33a2e;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="n10" value="">
+          <mxGeometry relative="1" x="-0.0011" as="geometry">
+            <Array as="points">
+              <mxPoint x="208" y="374" />
+              <mxPoint x="208" y="271.5" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -164,20 +147,16 @@
         <mxCell id="n45" edge="1" parent="1" source="n15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="n16" value="仍不可取">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="n46" edge="1" parent="1" source="n16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="n17" value="各部件候选取尽">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="n47" edge="1" parent="1" source="n17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="n18" value="被占">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="n48" edge="1" parent="1" source="n18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="n19" value="仍失败">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="n46" edge="1" parent="1" source="n16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="n17" value="各部件候取尽">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="42" y="0" as="offset" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="n49" edge="1" parent="1" source="n15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#b33a2e;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="n21" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="470" y="784.5" />
-              <mxPoint x="470" y="445.5" />
+              <mxPoint x="470" y="701" />
+              <mxPoint x="470" y="439" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -190,13 +169,47 @@
         <mxCell id="n52" edge="1" parent="1" source="n22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="n23" value="被占">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="n53" edge="1" parent="1" source="n23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="n24" value="仍失败">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="n54" edge="1" parent="1" source="n24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="n25" value="仍失败">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="n53" edge="1" parent="1" source="n23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.773;entryY=0;entryDx=0;entryDy=0;" target="n8" value="仍失败">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-60" as="offset" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="n55" edge="1" parent="1" source="n26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="n27" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note-end" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#efe7da;strokeColor=#8a7d70;strokeWidth=1.5;align=left;verticalAlign=middle;spacingLeft=16;" value="&lt;b&gt;末端说明&lt;/b&gt;　每条链路走到末尾仍无法取码（候选取尽 / 被占），即余字解析码失效 → 走全局兜底 &lt;b&gt;e → ;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="58" width="912" x="24" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="SCeTXCAhtAS3620XeC6b-1" edge="1" parent="1" source="n3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="SCeTXCAhtAS3620XeC6b-2" value="被占">
+          <mxGeometry relative="1" x="-0.1111" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="830" y="150" as="sourcePoint" />
+            <mxPoint x="844" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SCeTXCAhtAS3620XeC6b-2" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;" value="进入音似性+可读性判断&lt;div&gt;取余音/余部&lt;/div&gt;" vertex="1">
+          <mxGeometry height="52" width="164" x="762" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="eG_PBudTReNnEHQEZ--a-1" edge="1" parent="1" source="n5" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="SCeTXCAhtAS3620XeC6b-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="730" y="196" />
+              <mxPoint x="730" y="226" />
+            </Array>
+            <mxPoint x="360" y="400" as="sourcePoint" />
+            <mxPoint x="750" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eG_PBudTReNnEHQEZ--a-2" edge="1" parent="1" source="n4" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="n5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="340" y="130" as="sourcePoint" />
+            <mxPoint x="394" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6g-fU2hpWKhTVYu14XGS-1" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=12;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#5a4e44;" value="&lt;b&gt;读图&lt;/b&gt;&lt;br&gt;「规则 N」→ 余部综合规则第 N 条&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(90, 78, 68), rgb(177, 167, 158));&quot;&gt;虚线框 → 首选/次选余音&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="86" width="184" x="752" y="537.5" as="geometry" />
+        </mxCell>
+        <mxCell id="6g-fU2hpWKhTVYu14XGS-2" edge="1" parent="1" source="n17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.227;entryY=0;entryDx=0;entryDy=0;" target="n8" value="被占">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>

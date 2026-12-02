@@ -1650,6 +1650,7 @@
 鹘 gu3nr
 骨 gu3r
 股 gu3rp
+馉 gu3rr
 𦙶 gu3rs
 臌 gu3rv
 古 gu3s
@@ -1914,6 +1915,7 @@
 濠 hk2uu
 郝 hk3b
 皓 hk4b
+鄗 hk4bg
 颢 hk4i
 号 hk4k
 號 hk4k.
@@ -2947,6 +2949,7 @@
 焌 jp4h
 骏 jp4m
 俊 jp4r
+䐃 jp4rq
 晙 jp4ru
 畯 jp4t
 峻 jp4u
@@ -3079,6 +3082,7 @@
 娵 ju1n
 狙 ju1q
 俱 ju1r
+腒 ju1rs
 居 ju1s
 砠 ju1sq
 拘 ju1u
@@ -3111,6 +3115,7 @@
 沮 ju3uq
 举 ju3x
 踽 ju3z
+筥 ju3zl
 巨 ju45
 具 ju4b
 苣 ju4c
@@ -3719,6 +3724,7 @@
 疬 li4bc
 郦 li4bl
 疠 li4bw
+凓 li4bx
 历 li4c
 苈 li4cc
 莉 li4ch
@@ -6035,6 +6041,7 @@
 鹔 su4n
 素 su4q
 僳 su4r
+傃 su4rq
 缩 su4s
 塑 su4t
 溯 su4u
@@ -7756,6 +7763,7 @@
 汐 xi1ut
 饻 xi1uy
 奚 xi1v
+舾 xi1vk
 惜 xi1x
 恓 xi1xk
 悉 xi1xm
@@ -8200,6 +8208,7 @@
 压 ya4ct
 娅 ya4n
 氩 ya4q
+猰 ya4qq
 砑 ya4s
 揠 ya4u
 讶 ya4y
@@ -9337,6 +9346,7 @@
 枞 zs1mc
 鬃 zs1p
 倧 zs1r
+腙 zs1rb
 综 zs1s
 踪 zs1z
 偬 zs3r

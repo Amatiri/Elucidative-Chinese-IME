@@ -629,6 +629,7 @@
 妲 da2n
 鿎 da2s
 打 da2u
+溚 da2uc
 沓 da2ur
 怛 da2x
 达 da2z
@@ -767,10 +768,12 @@
 杕 di4md
 睇 di4mg
 娣 di4n
+媂 di4nj
 缔 di4s
 碲 di4sj
 地 di4t
 玓 di4w
+𤧛 di4wj
 谛 di4y
 第 di4z
 递 di4zd
@@ -1079,6 +1082,7 @@
 棼 ff2m
 坟 ff2t
 汾 ff2u
+𣸣 ff2ub
 粉 ff3m
 分 ff4d
 粪 ff4m
@@ -1777,6 +1781,7 @@
 艎 hd2v
 皇 hd2w
 璜 hd2wb
+瑝 hd2ww
 惶 hd2x
 鳇 hd2y
 遑 hd2z
@@ -3195,6 +3200,7 @@
 结 jx1s
 街 jx1t
 接 jx1u
+湝 jx1ub
 揭 jx1uh
 孑 jx21
 㔾 jx28
@@ -3498,6 +3504,7 @@
 蝰 kv2i
 喹 kv2k
 睽 kv2m
+骙 kv2mg
 暌 kv2r
 揆 kv2u
 夔 kv2ud
@@ -4418,6 +4425,7 @@
 敏 mn3u
 泯 mn3ue
 抿 mn3um
+湣 mn3ur
 闵 mn3w
 悯 mn3x
 愍 mn3xu
@@ -4519,6 +4527,7 @@
 媄 mz3n
 每 mz3r
 浼 mz3u
+渼 mz3uh
 躾 mz3uh.j
 寐 mz4b
 味 mz4k
@@ -5435,6 +5444,7 @@
 啓 qi3h.f
 啟 qi3h.t
 杞 qi3m
+棨 qi3mh
 婍 qi3n
 乞 qi3r
 企 qi3rv
@@ -5959,6 +5969,7 @@
 缫 sk1s
 缲 sk1sm
 搔 sk1u
+溞 sk1uz
 嫂 sk3n
 扫 sk3u
 埽 sk3u.t
@@ -6145,6 +6156,7 @@
 耥 th1n
 汤 th1u
 蹚 th1z
+鄌 th2b
 唐 th2g
 螳 th2i
 镗 th2j
@@ -6186,6 +6198,7 @@
 醍 ti2y
 鳀 ti2yu
 蹄 ti2z
+遆 ti2zd
 体 ti3r
 剃 ti4d
 薙 ti4d.c
@@ -7869,6 +7882,7 @@
 线 xm4s
 县 xm4sq
 縣 xm4sq.
+缐 xm4su
 馅 xm4u
 岘 xm4uj
 现 xm4w
@@ -8071,6 +8085,7 @@
 垿 xu4tg
 洫 xu4u
 溆 xu4uk
+湑 xu4ur
 㳚 xu4uu
 恤 xu4x
 恓 xu4x.x
@@ -8738,6 +8753,7 @@
 鼹 yj3f
 㫃 yj3fr
 戭 yj3g
+扊 yj3h
 蝘 yj3i
 䶮 yj3l
 眼 yj3m
@@ -8749,6 +8765,7 @@
 衍 yj3t
 厣 yj3tc
 演 yj3u
+渰 yj3uc
 掩 yj3ud
 沇 yj3us
 𪩘 yj3ux
@@ -8829,6 +8846,7 @@
 铟 yn1j
 喑 yn1k
 骃 yn1m
+𬮱 yn1mx
 姻 yn1n
 殷 yn1p
 氤 yn1q
@@ -9095,6 +9113,7 @@
 棫 yu4mg
 阈 yu4mh
 彧 yu4mi
+矞 yu4mj
 妪 yu4n
 鹆 yu4ng
 鹬 yu4nm
@@ -9149,6 +9168,7 @@
 茔 y;2t
 瀛 y;2u
 荥 y;2uc
+溁 y;2ur
 滢 y;2uy
 莹 y;2w
 迎 y;2z

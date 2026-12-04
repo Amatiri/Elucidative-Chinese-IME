@@ -138,6 +138,7 @@
 变量 bmld4
 便利 bmli4
 编码 bmma
+扁平 bmp;
 彡 bms
 便携 bmxx
 编写 bmxx3
@@ -458,9 +459,11 @@
 发现 faxm
 法则 faze
 否则 fbze
+分辨 ffbm
 分布 ffbu
 分别 ffbx
 奋斗 ffdb
+分工 ffgs
 分解 ffjx
 分界 ffjx4
 分离 ffli
@@ -510,6 +513,7 @@
 封妻荫子 fqyz fgqiynz
 服从 fucs
 辅导员 fudky
+幅度 fudu
 付费 fufz
 覆盖 fugl
 符合 fuhe
@@ -584,6 +588,7 @@
 刚刚 ghgh1
 杠杆 ghgj
 钢筋 ghjn1
+岗位 ghwz
 觥筹交错 gijc gsibjcc
 ι gio
 Ι gioc
@@ -643,6 +648,7 @@
 ψ gps
 Ψ gpsc
 关闭 grbi
+观测 grce
 ρ grh
 Ρ grhc
 观察 gria
@@ -818,6 +824,8 @@
 回复 hvfu
 恢复 hvfu4
 回过神 hvgou
+回顾 hvgu
+惠顾 hvgu4
 回归 hvgv
 回馈 hvkv
 回来 hvll
@@ -853,6 +861,7 @@
 彻底 iedi
 ɜ iee
 ə ies
+沉淀 ifdm
 沉默 ifmo
 沉重 ifvs
 城邦 igbh1
@@ -873,6 +882,7 @@
 常规 ihgv
 场景 ihj;
 长江 ihjd
+常见 ihjm
 厂商 ihuh
 尝试 ihui
 常数 ihuu4
@@ -1295,6 +1305,7 @@
 吝啬 lnse
 临时 lnui
 逻辑 loji
+落实 loui
 螺旋 loxr
 论述 lpuu
 论文 lpwf
@@ -1601,6 +1612,8 @@
 驱动 quds
 区分 quff
 区间 qujm1
+取决 qujt
+取决于 qujty
 取款 qukr
 曲奇 quqi2
 区位 quwz
@@ -1869,6 +1882,7 @@
 特别 tebx
 特点 tedm
 特朗普 telhp
+特征 tevg
 疼痛 tgts
 醍醐灌顶 thgd tihugrd
 ∨ tho4 txwj
@@ -1913,6 +1927,7 @@
 讨厌 tkyj
 涂蜡的氧化切制铜楼梯 tldt tldyhqvtlt
 台风 tlfg
+态势 tlui
 台湾 tlwj
 天津 tmjn
 添加 tmjw
@@ -2025,6 +2040,8 @@
 身体 ufti
 审题 ufti2
 ½ ufu21
+⅓ ufu31
+¼ ufu41
 神圣 ufug
 审视 ufui
 绅士 ufui4
@@ -2279,6 +2296,8 @@
 植物 viwu
 职务 viwu4
 执行 vix;
+直线 vixm
+支线 vixm4
 秩序 vixu
 只需 vixu1
 只有 viyb
@@ -2292,6 +2311,8 @@
 职员 viyr2
 志愿 viyr4
 制约 viyt
+职责 vize
+指责 vize2
 制造 vizk
 制作 vizo
 展开 vjkl
@@ -2503,6 +2524,7 @@
 物质 wuvi
 无职转生 wuvivru wvvu
 物种 wuvs3
+无限 wuxm4
 乌兹别克斯坦 wzbkst wzbt
 为何 wzhe2
 维护 wzhu

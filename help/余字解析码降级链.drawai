@@ -1,0 +1,645 @@
+{
+  "format": "dsh-drawai",
+  "schemaVersion": 1,
+  "id": "c9b34032-2346-4a8f-919d-ce1a01bacad5",
+  "pages": [
+    {
+      "id": "jieshu-yuyin-chain",
+      "name": "余字解析码降级链",
+      "doc": {
+        "version": 2,
+        "meta": {
+          "pinned": true,
+          "pageIndex": 0,
+          "pageCount": 1,
+          "pageNames": [
+            "余字解析码降级链"
+          ]
+        },
+        "nodes": [
+          {
+            "id": "n1",
+            "label": "余字解析码降级链（全景）",
+            "style": "html=1;fontSize=16;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#2c241e;fontStyle=1;text=1;align=left;verticalAlign=top;",
+            "x": 24,
+            "y": 8,
+            "w": 420,
+            "h": 30,
+            "layer": "1"
+          },
+          {
+            "id": "n2",
+            "label": "余字解析码\n（无部首别码 / 被占）",
+            "style": "rounded=1;arcSize=30;whiteSpace=wrap;html=1;fontSize=14;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#ffffff;fontStyle=1;fillColor=#b33a2e;strokeColor=none;",
+            "x": 492,
+            "y": 60,
+            "w": 216,
+            "h": 55,
+            "labelHtml": "余字解析码<br>（无部首别码 / 被占）",
+            "layer": "1"
+          },
+          {
+            "id": "n3",
+            "label": "未简字处理（链外补则）\n对整字作字形识别\n并查《通用规范汉字表》\n副码（若需）优先为 ;",
+            "style": "rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#2c241e;fillColor=#fdfaf4;strokeColor=#a8894a;strokeWidth=1.5;dashed=1;dashPattern=6 3;",
+            "x": 752,
+            "y": 60,
+            "w": 184,
+            "h": 86,
+            "labelHtml": "<b>未简字处理（链外补则）</b><br>对整字作字形识别<br>并查《通用规范汉字表》<br>副码（若需）优先为 ;",
+            "layer": "1"
+          },
+          {
+            "id": "n4",
+            "label": "余字音异且易读",
+            "style": "rounded=1;arcSize=22;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#2c241e;fontStyle=1;fillColor=#fdfaf4;strokeColor=#b33a2e;strokeWidth=1.5;",
+            "x": 24,
+            "y": 178,
+            "w": 164,
+            "h": 35,
+            "layer": "1"
+          },
+          {
+            "id": "n5",
+            "label": "余集合音似或难读\n（不成字 = 难读）",
+            "style": "rounded=1;arcSize=22;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#2c241e;fontStyle=1;fillColor=#fdfaf4;strokeColor=#b33a2e;strokeWidth=1.5;",
+            "x": 492,
+            "y": 170,
+            "w": 216,
+            "h": 52,
+            "labelHtml": "余集合音似或难读<br>（不成字 = 难读）",
+            "layer": "1"
+          },
+          {
+            "id": "n6",
+            "label": "取首选余音\n多个余音取常用余音\n空闲 → 取之",
+            "style": "rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#5a4e44;dashed=1;dashPattern=5 3;",
+            "x": 24,
+            "y": 245,
+            "w": 164,
+            "h": 69,
+            "labelHtml": "取首选<span style=\"color: light-dark(rgb(255, 51, 51), rgb(211, 204, 199));\">余音</span><br>多个余音取常用余音<br>空闲 → 取之",
+            "layer": "1"
+          },
+          {
+            "id": "n7",
+            "label": "取余部\n进入 (A)/(B) 整棵子树",
+            "style": "rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;",
+            "x": 24,
+            "y": 348,
+            "w": 164,
+            "h": 52,
+            "labelHtml": "取余部<br>进入 (A)/(B) 整棵子树",
+            "layer": "1"
+          },
+          {
+            "id": "n8",
+            "label": "次选余音（限多音余字）",
+            "style": "rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#5a4e44;strokeWidth=1.5;dashed=1;dashPattern=5 3;",
+            "x": 232,
+            "y": 898,
+            "w": 476,
+            "h": 44,
+            "layer": "1"
+          },
+          {
+            "id": "n10",
+            "label": "取余部",
+            "style": "rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;",
+            "x": 525,
+            "y": 254,
+            "w": 150,
+            "h": 35,
+            "layer": "1"
+          },
+          {
+            "id": "n11",
+            "label": "(A) 余字合体 / 不成字",
+            "style": "rounded=1;arcSize=22;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#2c241e;fontStyle=1;fillColor=#efe7da;strokeColor=#8a7d70;",
+            "x": 232,
+            "y": 345,
+            "w": 216,
+            "h": 35,
+            "layer": "1"
+          },
+          {
+            "id": "n12",
+            "label": "结构特殊规则（规则 3）\n条件成立且码空闲 →\n取余字上（左）部",
+            "style": "rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;",
+            "x": 232,
+            "y": 408,
+            "w": 216,
+            "h": 62,
+            "labelHtml": "结构特殊规则（规则 3）<br>条件成立且码空闲 →<br>取余字上（左）部",
+            "layer": "1"
+          },
+          {
+            "id": "n13",
+            "label": "余部首传递（规则 1）\n余字成字（合体）且码空闲 →\n取部首码，表外取初码",
+            "style": "rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;",
+            "x": 232,
+            "y": 498,
+            "w": 216,
+            "h": 62,
+            "labelHtml": "<span style=\"color: light-dark(rgb(255, 51, 51), rgb(211, 204, 199));\">余部首传递</span>（规则 1）<br>余字成字（合体）且码空闲 →<br>取部首码，表外取初码",
+            "layer": "1"
+          },
+          {
+            "id": "n14",
+            "label": "一般余集合选取（规则 2）\n逐部件：别码 → 易读 → 音似\n取到空闲码",
+            "style": "rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;",
+            "x": 232,
+            "y": 588,
+            "w": 216,
+            "h": 62,
+            "labelHtml": "一般余集合选取（规则 2）<br>逐部件：别码 → 易读 → 音似<br>取到空闲码",
+            "layer": "1"
+          },
+          {
+            "id": "n15",
+            "label": "递归嵌套再拆一层\n独体部件 → 复用 (B) 整支",
+            "style": "rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;",
+            "x": 232,
+            "y": 678,
+            "w": 216,
+            "h": 46,
+            "labelHtml": "递归嵌套再拆一层<br>独体部件 → 复用 (B) 整支",
+            "layer": "1"
+          },
+          {
+            "id": "n16",
+            "label": "逐步放开要求\n音似性 / 单笔画 / 现代字形",
+            "style": "rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;",
+            "x": 232,
+            "y": 754,
+            "w": 216,
+            "h": 50,
+            "labelHtml": "逐步放开要求<br>音似性 / 单笔画 / 现代字形",
+            "layer": "1"
+          },
+          {
+            "id": "n17",
+            "label": "首选余音\n空闲 → 取之",
+            "style": "rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#5a4e44;dashed=1;dashPattern=5 3;",
+            "x": 232,
+            "y": 828,
+            "w": 216,
+            "h": 50,
+            "labelHtml": "首选余音<br>空闲 → 取之",
+            "layer": "1"
+          },
+          {
+            "id": "n20",
+            "label": "(B) 余字独体",
+            "style": "rounded=1;arcSize=22;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#2c241e;fontStyle=1;fillColor=#efe7da;strokeColor=#8a7d70;",
+            "x": 492,
+            "y": 345,
+            "w": 216,
+            "h": 35,
+            "layer": "1"
+          },
+          {
+            "id": "n21",
+            "label": "独体字余字拆分 ①②③\n（规则 4）\n可拆且码空闲 → 取码",
+            "style": "rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;",
+            "x": 492,
+            "y": 408,
+            "w": 216,
+            "h": 62,
+            "labelHtml": "独体字余字拆分 ①②③<br>（规则 4）<br>可拆且码空闲 → 取码",
+            "layer": "1"
+          },
+          {
+            "id": "n22",
+            "label": "首选余音\n空闲 → 取之",
+            "style": "rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#5a4e44;dashed=1;dashPattern=5 3;",
+            "x": 492,
+            "y": 498,
+            "w": 216,
+            "h": 62,
+            "labelHtml": "首选余音<br>空闲 → 取之",
+            "layer": "1"
+          },
+          {
+            "id": "n23",
+            "label": "④ 余音被占时次选\n非部首字代替 / 大形取 d\n参考繁体等其他字形扩 ②\n成功 → 取码",
+            "style": "rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;",
+            "x": 492,
+            "y": 588,
+            "w": 216,
+            "h": 82,
+            "labelHtml": "④ 余音被占时次选<br>非部首字代替 / 大形取 d<br>参考繁体等其他字形扩 ②<br>成功 → 取码",
+            "layer": "1"
+          },
+          {
+            "id": "n26",
+            "label": "(C) 余集合是单笔画",
+            "style": "rounded=1;arcSize=22;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#2c241e;fontStyle=1;fillColor=#efe7da;strokeColor=#8a7d70;",
+            "x": 752,
+            "y": 345,
+            "w": 184,
+            "h": 35,
+            "layer": "1"
+          },
+          {
+            "id": "n27",
+            "label": "余单笔画处理（规则 5）\n（「一」亦视作笔画，不成字）\n该笔画取为副码\n（部首次码）\n例：系 xi4sp / ji4sp",
+            "style": "rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;",
+            "x": 752,
+            "y": 410,
+            "w": 184,
+            "h": 110,
+            "labelHtml": "余单笔画处理（规则 5）<br>（「一」亦视作笔画，不成字）<br>该笔画取为副码<br>（部首次码）<br>例：系 xi4sp / ji4sp",
+            "layer": "1"
+          },
+          {
+            "id": "note-end",
+            "label": "末端说明 每条链路走到末尾仍无法取码（候选取尽 / 被占），即余字解析码失效 → 走全局兜底 e → ;",
+            "style": "rounded=1;arcSize=8;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#2c241e;fillColor=#efe7da;strokeColor=#8a7d70;strokeWidth=1.5;align=left;verticalAlign=middle;spacingLeft=16;",
+            "x": 24,
+            "y": 990,
+            "w": 912,
+            "h": 58,
+            "labelHtml": "<b>末端说明</b>　每条链路走到末尾仍无法取码（候选取尽 / 被占），即余字解析码失效 → 走全局兜底 <b>e → ;</b>",
+            "layer": "1"
+          },
+          {
+            "id": "SCeTXCAhtAS3620XeC6b-2",
+            "label": "进入音似性+可读性判断取余音/余部",
+            "style": "rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;",
+            "x": 762,
+            "y": 200,
+            "w": 164,
+            "h": 52,
+            "labelHtml": "进入音似性+可读性判断<div>取余音/余部</div>",
+            "layer": "1"
+          },
+          {
+            "id": "6g-fU2hpWKhTVYu14XGS-1",
+            "label": "读图\n「规则 N」→ 余部综合规则第 N 条虚线框 → 首选/次选余音",
+            "style": "html=1;fontSize=12;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#5a4e44;text=1;align=left;verticalAlign=top;",
+            "x": 752,
+            "y": 537.5,
+            "w": 184,
+            "h": 86,
+            "labelHtml": "<b>读图</b><br>「规则 N」→ 余部综合规则第 N 条<div><span style=\"background-color: transparent; color: light-dark(rgb(90, 78, 68), rgb(177, 167, 158));\">虚线框 → 首选/次选余音</span></div>",
+            "layer": "1"
+          }
+        ],
+        "edges": [
+          {
+            "id": "n29",
+            "style": "rounded=0;html=1;fontSize=11;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#8a7d70;strokeColor=#5a4e44;strokeWidth=1;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;exitX=0;exitY=0.4;entryX=0.5;entryY=0;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#fdfaf4;exitDx=0;exitDy=0;entryDx=0;entryDy=0;",
+            "from": "n2",
+            "to": "n4",
+            "points": [
+              {
+                "x": 106,
+                "y": 82
+              }
+            ],
+            "layer": "1"
+          },
+          {
+            "id": "n30",
+            "style": "rounded=0;html=1;fontSize=11;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#8a7d70;strokeColor=#5a4e44;strokeWidth=1;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#fdfaf4;exitDx=0;exitDy=0;entryDx=0;entryDy=0;",
+            "from": "n2",
+            "to": "n5",
+            "layer": "1"
+          },
+          {
+            "id": "n31",
+            "style": "rounded=0;html=1;fontSize=11;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#8a7d70;strokeColor=#a8894a;strokeWidth=1;dashed=1;dashPattern=6 4;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;exitX=0.75;exitY=0;entryX=0.5;entryY=0;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#fdfaf4;exitDx=0;exitDy=0;entryDx=0;entryDy=0;",
+            "from": "n2",
+            "to": "n3",
+            "label": "类推简化问题",
+            "points": [
+              {
+                "x": 654,
+                "y": 40
+              },
+              {
+                "x": 844,
+                "y": 40
+              }
+            ],
+            "layer": "1"
+          },
+          {
+            "id": "n32",
+            "style": "rounded=0;html=1;fontSize=11;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#8a7d70;strokeColor=#5a4e44;strokeWidth=1;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#fdfaf4;exitDx=0;exitDy=0;entryDx=0;entryDy=0;",
+            "from": "n4",
+            "to": "n6",
+            "layer": "1"
+          },
+          {
+            "id": "n33",
+            "style": "rounded=0;html=1;fontSize=11;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#8a7d70;strokeColor=#5a4e44;strokeWidth=1;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#fdfaf4;exitDx=0;exitDy=0;entryDx=0;entryDy=0;",
+            "from": "n6",
+            "to": "n7",
+            "label": "被占",
+            "layer": "1"
+          },
+          {
+            "id": "n34",
+            "style": "rounded=0;html=1;fontSize=11;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#8a7d70;strokeColor=#5a4e44;strokeWidth=1;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;entryX=0;entryY=0.5;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#fdfaf4;exitDx=0;exitDy=0;entryDx=0;entryDy=0;",
+            "from": "n7",
+            "to": "n8",
+            "label": "余部失效（候选取尽）",
+            "points": [
+              {
+                "x": 106,
+                "y": 920
+              }
+            ],
+            "layer": "1"
+          },
+          {
+            "id": "n36",
+            "style": "rounded=0;html=1;fontSize=11;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#8a7d70;strokeColor=#b33a2e;strokeWidth=1;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#fdfaf4;exitDx=0;exitDy=0;entryDx=0;entryDy=0;",
+            "from": "n7",
+            "to": "n10",
+            "points": [
+              {
+                "x": 208,
+                "y": 374
+              },
+              {
+                "x": 208,
+                "y": 271.5
+              }
+            ],
+            "layer": "1"
+          },
+          {
+            "id": "n37",
+            "style": "rounded=0;html=1;fontSize=11;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#8a7d70;strokeColor=#5a4e44;strokeWidth=1;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#fdfaf4;exitDx=0;exitDy=0;entryDx=0;entryDy=0;",
+            "from": "n5",
+            "to": "n10",
+            "layer": "1"
+          },
+          {
+            "id": "n38",
+            "style": "rounded=0;html=1;fontSize=11;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#8a7d70;strokeColor=#5a4e44;strokeWidth=1;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;exitX=0.25;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#fdfaf4;exitDx=0;exitDy=0;entryDx=0;entryDy=0;",
+            "from": "n10",
+            "to": "n11",
+            "points": [
+              {
+                "x": 562.5,
+                "y": 320
+              },
+              {
+                "x": 340,
+                "y": 320
+              }
+            ],
+            "layer": "1"
+          },
+          {
+            "id": "n39",
+            "style": "rounded=0;html=1;fontSize=11;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#8a7d70;strokeColor=#5a4e44;strokeWidth=1;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#fdfaf4;exitDx=0;exitDy=0;entryDx=0;entryDy=0;",
+            "from": "n10",
+            "to": "n20",
+            "layer": "1"
+          },
+          {
+            "id": "n40",
+            "style": "rounded=0;html=1;fontSize=11;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#8a7d70;strokeColor=#5a4e44;strokeWidth=1;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;exitX=0.75;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#fdfaf4;exitDx=0;exitDy=0;entryDx=0;entryDy=0;",
+            "from": "n10",
+            "to": "n26",
+            "points": [
+              {
+                "x": 637.5,
+                "y": 320
+              },
+              {
+                "x": 844,
+                "y": 320
+              }
+            ],
+            "layer": "1"
+          },
+          {
+            "id": "n41",
+            "style": "rounded=0;html=1;fontSize=11;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#8a7d70;strokeColor=#5a4e44;strokeWidth=1;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#fdfaf4;exitDx=0;exitDy=0;entryDx=0;entryDy=0;",
+            "from": "n11",
+            "to": "n12",
+            "layer": "1"
+          },
+          {
+            "id": "n42",
+            "style": "rounded=0;html=1;fontSize=11;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#8a7d70;strokeColor=#5a4e44;strokeWidth=1;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#fdfaf4;exitDx=0;exitDy=0;entryDx=0;entryDy=0;",
+            "from": "n12",
+            "to": "n13",
+            "label": "否则",
+            "layer": "1"
+          },
+          {
+            "id": "n43",
+            "style": "rounded=0;html=1;fontSize=11;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#8a7d70;strokeColor=#5a4e44;strokeWidth=1;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#fdfaf4;exitDx=0;exitDy=0;entryDx=0;entryDy=0;",
+            "from": "n13",
+            "to": "n14",
+            "label": "被占 / 余集合不成字",
+            "layer": "1"
+          },
+          {
+            "id": "n44",
+            "style": "rounded=0;html=1;fontSize=11;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#8a7d70;strokeColor=#5a4e44;strokeWidth=1;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#fdfaf4;exitDx=0;exitDy=0;entryDx=0;entryDy=0;",
+            "from": "n14",
+            "to": "n15",
+            "label": "无码可取",
+            "layer": "1"
+          },
+          {
+            "id": "n45",
+            "style": "rounded=0;html=1;fontSize=11;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#8a7d70;strokeColor=#5a4e44;strokeWidth=1;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#fdfaf4;exitDx=0;exitDy=0;entryDx=0;entryDy=0;",
+            "from": "n15",
+            "to": "n16",
+            "label": "仍不可取",
+            "layer": "1"
+          },
+          {
+            "id": "n46",
+            "style": "rounded=0;html=1;fontSize=11;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#8a7d70;strokeColor=#5a4e44;strokeWidth=1;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#fdfaf4;exitDx=0;exitDy=0;entryDx=0;entryDy=0;",
+            "from": "n16",
+            "to": "n17",
+            "label": "各部件候取尽",
+            "layer": "1"
+          },
+          {
+            "id": "n49",
+            "style": "rounded=0;html=1;fontSize=11;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#8a7d70;strokeColor=#b33a2e;strokeWidth=1;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#fdfaf4;exitDx=0;exitDy=0;entryDx=0;entryDy=0;",
+            "from": "n15",
+            "to": "n21",
+            "points": [
+              {
+                "x": 470,
+                "y": 701
+              },
+              {
+                "x": 470,
+                "y": 439
+              }
+            ],
+            "layer": "1"
+          },
+          {
+            "id": "n50",
+            "style": "rounded=0;html=1;fontSize=11;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#8a7d70;strokeColor=#5a4e44;strokeWidth=1;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#fdfaf4;exitDx=0;exitDy=0;entryDx=0;entryDy=0;",
+            "from": "n20",
+            "to": "n21",
+            "layer": "1"
+          },
+          {
+            "id": "n51",
+            "style": "rounded=0;html=1;fontSize=11;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#8a7d70;strokeColor=#5a4e44;strokeWidth=1;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#fdfaf4;exitDx=0;exitDy=0;entryDx=0;entryDy=0;",
+            "from": "n21",
+            "to": "n22",
+            "label": "不可拆 / 产出码全被占",
+            "layer": "1"
+          },
+          {
+            "id": "n52",
+            "style": "rounded=0;html=1;fontSize=11;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#8a7d70;strokeColor=#5a4e44;strokeWidth=1;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#fdfaf4;exitDx=0;exitDy=0;entryDx=0;entryDy=0;",
+            "from": "n22",
+            "to": "n23",
+            "label": "被占",
+            "layer": "1"
+          },
+          {
+            "id": "n53",
+            "style": "rounded=0;html=1;fontSize=11;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#8a7d70;strokeColor=#5a4e44;strokeWidth=1;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;entryX=0.773;entryY=0;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#fdfaf4;exitDx=0;exitDy=0;entryDx=0;entryDy=0;",
+            "from": "n23",
+            "to": "n8",
+            "label": "仍失败",
+            "layer": "1"
+          },
+          {
+            "id": "n55",
+            "style": "rounded=0;html=1;fontSize=11;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#8a7d70;strokeColor=#5a4e44;strokeWidth=1;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#fdfaf4;exitDx=0;exitDy=0;entryDx=0;entryDy=0;",
+            "from": "n26",
+            "to": "n27",
+            "layer": "1"
+          },
+          {
+            "id": "SCeTXCAhtAS3620XeC6b-1",
+            "style": "rounded=0;html=1;fontSize=11;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#8a7d70;strokeColor=#5a4e44;strokeWidth=1;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#fdfaf4;exitDx=0;exitDy=0;entryDx=0;entryDy=0;",
+            "from": "n3",
+            "to": "SCeTXCAhtAS3620XeC6b-2",
+            "label": "被占",
+            "layer": "1"
+          },
+          {
+            "id": "eG_PBudTReNnEHQEZ--a-1",
+            "style": "rounded=0;html=1;strokeWidth=2;dashed=1;dashPattern=1 3;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=none;defaultLabelBackgroundColor=page;labelPadding=0 4;entryDx=0;entryDy=0;exitDx=0;exitDy=0;",
+            "from": "n5",
+            "to": "SCeTXCAhtAS3620XeC6b-2",
+            "points": [
+              {
+                "x": 730,
+                "y": 196
+              },
+              {
+                "x": 730,
+                "y": 226
+              }
+            ],
+            "layer": "1"
+          },
+          {
+            "id": "eG_PBudTReNnEHQEZ--a-2",
+            "style": "rounded=0;html=1;strokeWidth=2;dashed=1;dashPattern=1 3;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=none;defaultLabelBackgroundColor=page;labelPadding=0 4;entryDx=0;entryDy=0;exitDx=0;exitDy=0;",
+            "from": "n4",
+            "to": "n5",
+            "layer": "1"
+          },
+          {
+            "id": "6g-fU2hpWKhTVYu14XGS-2",
+            "style": "rounded=0;html=1;fontSize=11;fontFamily=Helvetica,Arial,'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif;fontColor=#8a7d70;strokeColor=#5a4e44;strokeWidth=1;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;entryX=0.227;entryY=0;endArrow=block;endFill=1;endSize=6;labelBackgroundColor=#fdfaf4;exitDx=0;exitDy=0;entryDx=0;entryDy=0;",
+            "from": "n17",
+            "to": "n8",
+            "label": "被占",
+            "layer": "1"
+          }
+        ],
+        "labels": [],
+        "drawOrder": [
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8",
+          "n10",
+          "n11",
+          "n12",
+          "n13",
+          "n14",
+          "n15",
+          "n16",
+          "n17",
+          "n20",
+          "n21",
+          "n22",
+          "n23",
+          "n26",
+          "n27",
+          "n29",
+          "n30",
+          "n31",
+          "n32",
+          "n33",
+          "n34",
+          "n36",
+          "n37",
+          "n38",
+          "n39",
+          "n40",
+          "n41",
+          "n42",
+          "n43",
+          "n44",
+          "n45",
+          "n46",
+          "n49",
+          "n50",
+          "n51",
+          "n52",
+          "n53",
+          "n55",
+          "note-end",
+          "SCeTXCAhtAS3620XeC6b-1",
+          "SCeTXCAhtAS3620XeC6b-2",
+          "eG_PBudTReNnEHQEZ--a-1",
+          "eG_PBudTReNnEHQEZ--a-2",
+          "6g-fU2hpWKhTVYu14XGS-1",
+          "6g-fU2hpWKhTVYu14XGS-2"
+        ],
+        "layers": [
+          {
+            "id": "1",
+            "name": "",
+            "visible": true,
+            "locked": false
+          }
+        ],
+        "page": {
+          "w": 960,
+          "h": 1080
+        }
+      },
+      "notes": [
+        "18 个 HTML 标签：文字节点支持部分富文本，复杂格式可能简化；其他节点和连线按纯文本显示，修改后格式可能丢失"
+      ]
+    }
+  ],
+  "compat": {
+    "drawio": "<mxfile host=\"Electron\" agent=\"draw.io\">\n  <diagram id=\"jieshu-yuyin-chain\" name=\"余字解析码降级链\">\n    <mxGraphModel dx=\"682\" dy=\"598\" grid=\"1\" gridSize=\"10\" guides=\"1\" tooltips=\"1\" connect=\"1\" arrows=\"1\" fold=\"1\" page=\"1\" pageScale=\"1\" pageWidth=\"960\" pageHeight=\"1080\" background=\"#fdfaf4\" math=\"0\" shadow=\"0\">\n      <root>\n        <mxCell id=\"0\" />\n        <mxCell id=\"1\" parent=\"0\" />\n        <mxCell id=\"n1\" parent=\"1\" style=\"text;html=1;align=left;verticalAlign=top;fontSize=16;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fontStyle=1;\" value=\"余字解析码降级链（全景）\" vertex=\"1\">\n          <mxGeometry height=\"30\" width=\"420\" x=\"24\" y=\"8\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n2\" parent=\"1\" style=\"rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#b33a2e;strokeColor=none;fontColor=#ffffff;fontSize=14;fontStyle=1;arcSize=30;\" value=\"余字解析码&lt;br&gt;（无部首别码 / 被占）\" vertex=\"1\">\n          <mxGeometry height=\"55\" width=\"216\" x=\"492\" y=\"60\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n3\" parent=\"1\" style=\"rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#fdfaf4;strokeColor=#a8894a;dashed=1;dashPattern=6 3;strokeWidth=1.5;\" value=\"&lt;b&gt;未简字处理（链外补则）&lt;/b&gt;&lt;br&gt;对整字作字形识别&lt;br&gt;并查《通用规范汉字表》&lt;br&gt;副码（若需）优先为 ;\" vertex=\"1\">\n          <mxGeometry height=\"86\" width=\"184\" x=\"752\" y=\"60\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n4\" parent=\"1\" style=\"rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#fdfaf4;strokeColor=#b33a2e;strokeWidth=1.5;fontStyle=1;arcSize=22;\" value=\"余字音异且易读\" vertex=\"1\">\n          <mxGeometry height=\"35\" width=\"164\" x=\"24\" y=\"178\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n5\" parent=\"1\" style=\"rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#fdfaf4;strokeColor=#b33a2e;strokeWidth=1.5;fontStyle=1;arcSize=22;\" value=\"余集合音似或难读&lt;br&gt;（不成字 = 难读）\" vertex=\"1\">\n          <mxGeometry height=\"52\" width=\"216\" x=\"492\" y=\"170\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n6\" parent=\"1\" style=\"rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#5a4e44;dashed=1;dashPattern=5 3;\" value=\"取首选&lt;span style=&quot;color: light-dark(rgb(255, 51, 51), rgb(211, 204, 199));&quot;&gt;余音&lt;/span&gt;&lt;br&gt;多个余音取常用余音&lt;br&gt;空闲 → 取之\" vertex=\"1\">\n          <mxGeometry height=\"69\" width=\"164\" x=\"24\" y=\"245\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n7\" parent=\"1\" style=\"rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;\" value=\"取余部&lt;br&gt;进入 (A)/(B) 整棵子树\" vertex=\"1\">\n          <mxGeometry height=\"52\" width=\"164\" x=\"24\" y=\"348\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n8\" parent=\"1\" style=\"rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#5a4e44;dashed=1;dashPattern=5 3;strokeWidth=1.5;\" value=\"次选余音（限多音余字）\" vertex=\"1\">\n          <mxGeometry height=\"44\" width=\"476\" x=\"232\" y=\"898\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n10\" parent=\"1\" style=\"rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;\" value=\"取余部\" vertex=\"1\">\n          <mxGeometry height=\"35\" width=\"150\" x=\"525\" y=\"254\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n11\" parent=\"1\" style=\"rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#efe7da;strokeColor=#8a7d70;fontStyle=1;arcSize=22;\" value=\"(A) 余字合体 / 不成字\" vertex=\"1\">\n          <mxGeometry height=\"35\" width=\"216\" x=\"232\" y=\"345\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n12\" parent=\"1\" style=\"rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;\" value=\"结构特殊规则（规则 3）&lt;br&gt;条件成立且码空闲 →&lt;br&gt;取余字上（左）部\" vertex=\"1\">\n          <mxGeometry height=\"62\" width=\"216\" x=\"232\" y=\"408\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n13\" parent=\"1\" style=\"rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;\" value=\"&lt;span style=&quot;color: light-dark(rgb(255, 51, 51), rgb(211, 204, 199));&quot;&gt;余部首传递&lt;/span&gt;（规则 1）&lt;br&gt;余字成字（合体）且码空闲 →&lt;br&gt;取部首码，表外取初码\" vertex=\"1\">\n          <mxGeometry height=\"62\" width=\"216\" x=\"232\" y=\"498\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n14\" parent=\"1\" style=\"rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;\" value=\"一般余集合选取（规则 2）&lt;br&gt;逐部件：别码 → 易读 → 音似&lt;br&gt;取到空闲码\" vertex=\"1\">\n          <mxGeometry height=\"62\" width=\"216\" x=\"232\" y=\"588\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n15\" parent=\"1\" style=\"rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;\" value=\"递归嵌套再拆一层&lt;br&gt;独体部件 → 复用 (B) 整支\" vertex=\"1\">\n          <mxGeometry height=\"46\" width=\"216\" x=\"232\" y=\"678\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n16\" parent=\"1\" style=\"rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;\" value=\"逐步放开要求&lt;br&gt;音似性 / 单笔画 / 现代字形\" vertex=\"1\">\n          <mxGeometry height=\"44\" width=\"216\" x=\"232\" y=\"754\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n17\" parent=\"1\" style=\"rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#5a4e44;dashed=1;dashPattern=5 3;\" value=\"首选余音&lt;br&gt;空闲 → 取之\" vertex=\"1\">\n          <mxGeometry height=\"38\" width=\"216\" x=\"232\" y=\"828\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n20\" parent=\"1\" style=\"rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#efe7da;strokeColor=#8a7d70;fontStyle=1;arcSize=22;\" value=\"(B) 余字独体\" vertex=\"1\">\n          <mxGeometry height=\"35\" width=\"216\" x=\"492\" y=\"345\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n21\" parent=\"1\" style=\"rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;\" value=\"独体字余字拆分 ①②③&lt;br&gt;（规则 4）&lt;br&gt;可拆且码空闲 → 取码\" vertex=\"1\">\n          <mxGeometry height=\"62\" width=\"216\" x=\"492\" y=\"408\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n22\" parent=\"1\" style=\"rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#5a4e44;dashed=1;dashPattern=5 3;\" value=\"首选余音&lt;br&gt;空闲 → 取之\" vertex=\"1\">\n          <mxGeometry height=\"62\" width=\"216\" x=\"492\" y=\"498\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n23\" parent=\"1\" style=\"rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;\" value=\"④ 余音被占时次选&lt;br&gt;非部首字代替 / 大形取 d&lt;br&gt;参考繁体等其他字形扩 ②&lt;br&gt;成功 → 取码\" vertex=\"1\">\n          <mxGeometry height=\"82\" width=\"216\" x=\"492\" y=\"588\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n26\" parent=\"1\" style=\"rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#efe7da;strokeColor=#8a7d70;fontStyle=1;arcSize=22;\" value=\"(C) 余集合是单笔画\" vertex=\"1\">\n          <mxGeometry height=\"35\" width=\"184\" x=\"752\" y=\"345\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n27\" parent=\"1\" style=\"rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;\" value=\"余单笔画处理（规则 5）&lt;br&gt;（「一」亦视作笔画，不成字）&lt;br&gt;该笔画取为副码&lt;br&gt;（部首次码）&lt;br&gt;例：系 xi4sp / ji4sp\" vertex=\"1\">\n          <mxGeometry height=\"103\" width=\"184\" x=\"752\" y=\"410\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n29\" edge=\"1\" parent=\"1\" source=\"n2\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0;exitY=0.4;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;\" target=\"n4\" value=\"\">\n          <mxGeometry relative=\"1\" as=\"geometry\">\n            <Array as=\"points\">\n              <mxPoint x=\"106\" y=\"82\" />\n            </Array>\n          </mxGeometry>\n        </mxCell>\n        <mxCell id=\"n30\" edge=\"1\" parent=\"1\" source=\"n2\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;\" target=\"n5\" value=\"\">\n          <mxGeometry relative=\"1\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n31\" edge=\"1\" parent=\"1\" source=\"n2\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#a8894a;dashed=1;dashPattern=6 4;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;\" target=\"n3\" value=\"类推简化问题\">\n          <mxGeometry relative=\"1\" as=\"geometry\">\n            <mxPoint y=\"-9\" as=\"offset\" />\n            <Array as=\"points\">\n              <mxPoint x=\"654\" y=\"40\" />\n              <mxPoint x=\"844\" y=\"40\" />\n            </Array>\n          </mxGeometry>\n        </mxCell>\n        <mxCell id=\"n32\" edge=\"1\" parent=\"1\" source=\"n4\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;\" target=\"n6\" value=\"\">\n          <mxGeometry relative=\"1\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n33\" edge=\"1\" parent=\"1\" source=\"n6\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;\" target=\"n7\" value=\"被占\">\n          <mxGeometry relative=\"1\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n34\" edge=\"1\" parent=\"1\" source=\"n7\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;\" target=\"n8\" value=\"余部失效（候选取尽）\">\n          <mxGeometry relative=\"1\" as=\"geometry\">\n            <Array as=\"points\">\n              <mxPoint x=\"106\" y=\"920\" />\n            </Array>\n          </mxGeometry>\n        </mxCell>\n        <mxCell id=\"n36\" edge=\"1\" parent=\"1\" source=\"n7\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#b33a2e;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;\" target=\"n10\" value=\"\">\n          <mxGeometry relative=\"1\" x=\"-0.0011\" as=\"geometry\">\n            <Array as=\"points\">\n              <mxPoint x=\"208\" y=\"374\" />\n              <mxPoint x=\"208\" y=\"271.5\" />\n            </Array>\n          </mxGeometry>\n        </mxCell>\n        <mxCell id=\"n37\" edge=\"1\" parent=\"1\" source=\"n5\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;\" target=\"n10\" value=\"\">\n          <mxGeometry relative=\"1\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n38\" edge=\"1\" parent=\"1\" source=\"n10\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;\" target=\"n11\" value=\"\">\n          <mxGeometry relative=\"1\" as=\"geometry\">\n            <Array as=\"points\">\n              <mxPoint x=\"562.5\" y=\"320\" />\n              <mxPoint x=\"340\" y=\"320\" />\n            </Array>\n          </mxGeometry>\n        </mxCell>\n        <mxCell id=\"n39\" edge=\"1\" parent=\"1\" source=\"n10\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;\" target=\"n20\" value=\"\">\n          <mxGeometry relative=\"1\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n40\" edge=\"1\" parent=\"1\" source=\"n10\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;\" target=\"n26\" value=\"\">\n          <mxGeometry relative=\"1\" as=\"geometry\">\n            <Array as=\"points\">\n              <mxPoint x=\"637.5\" y=\"320\" />\n              <mxPoint x=\"844\" y=\"320\" />\n            </Array>\n          </mxGeometry>\n        </mxCell>\n        <mxCell id=\"n41\" edge=\"1\" parent=\"1\" source=\"n11\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;\" target=\"n12\" value=\"\">\n          <mxGeometry relative=\"1\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n42\" edge=\"1\" parent=\"1\" source=\"n12\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;\" target=\"n13\" value=\"否则\">\n          <mxGeometry relative=\"1\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n43\" edge=\"1\" parent=\"1\" source=\"n13\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;\" target=\"n14\" value=\"被占 / 余集合不成字\">\n          <mxGeometry relative=\"1\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n44\" edge=\"1\" parent=\"1\" source=\"n14\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;\" target=\"n15\" value=\"无码可取\">\n          <mxGeometry relative=\"1\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n45\" edge=\"1\" parent=\"1\" source=\"n15\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;\" target=\"n16\" value=\"仍不可取\">\n          <mxGeometry relative=\"1\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n46\" edge=\"1\" parent=\"1\" source=\"n16\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;\" target=\"n17\" value=\"各部件候取尽\">\n          <mxGeometry relative=\"1\" as=\"geometry\">\n            <mxPoint x=\"42\" y=\"0\" as=\"offset\" />\n          </mxGeometry>\n        </mxCell>\n        <mxCell id=\"n49\" edge=\"1\" parent=\"1\" source=\"n15\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#b33a2e;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;\" target=\"n21\" value=\"\">\n          <mxGeometry relative=\"1\" as=\"geometry\">\n            <Array as=\"points\">\n              <mxPoint x=\"470\" y=\"701\" />\n              <mxPoint x=\"470\" y=\"439\" />\n            </Array>\n          </mxGeometry>\n        </mxCell>\n        <mxCell id=\"n50\" edge=\"1\" parent=\"1\" source=\"n20\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;\" target=\"n21\" value=\"\">\n          <mxGeometry relative=\"1\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n51\" edge=\"1\" parent=\"1\" source=\"n21\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;\" target=\"n22\" value=\"不可拆 / 产出码全被占\">\n          <mxGeometry relative=\"1\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n52\" edge=\"1\" parent=\"1\" source=\"n22\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;\" target=\"n23\" value=\"被占\">\n          <mxGeometry relative=\"1\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"n53\" edge=\"1\" parent=\"1\" source=\"n23\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.773;entryY=0;entryDx=0;entryDy=0;\" target=\"n8\" value=\"仍失败\">\n          <mxGeometry relative=\"1\" as=\"geometry\">\n            <mxPoint y=\"-60\" as=\"offset\" />\n          </mxGeometry>\n        </mxCell>\n        <mxCell id=\"n55\" edge=\"1\" parent=\"1\" source=\"n26\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;\" target=\"n27\" value=\"\">\n          <mxGeometry relative=\"1\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"note-end\" parent=\"1\" style=\"rounded=1;arcSize=8;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#efe7da;strokeColor=#8a7d70;strokeWidth=1.5;align=left;verticalAlign=middle;spacingLeft=16;\" value=\"&lt;b&gt;末端说明&lt;/b&gt;　每条链路走到末尾仍无法取码（候选取尽 / 被占），即余字解析码失效 → 走全局兜底 &lt;b&gt;e → ;&lt;/b&gt;\" vertex=\"1\">\n          <mxGeometry height=\"58\" width=\"912\" x=\"24\" y=\"990\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"SCeTXCAhtAS3620XeC6b-1\" edge=\"1\" parent=\"1\" source=\"n3\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;\" target=\"SCeTXCAhtAS3620XeC6b-2\" value=\"被占\">\n          <mxGeometry relative=\"1\" x=\"-0.1111\" as=\"geometry\">\n            <mxPoint as=\"offset\" />\n            <mxPoint x=\"830\" y=\"150\" as=\"sourcePoint\" />\n            <mxPoint x=\"844\" y=\"200\" as=\"targetPoint\" />\n          </mxGeometry>\n        </mxCell>\n        <mxCell id=\"SCeTXCAhtAS3620XeC6b-2\" parent=\"1\" style=\"rounded=1;arcSize=14;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#2c241e;fillColor=#ffffff;strokeColor=#8a7d70;\" value=\"进入音似性+可读性判断&lt;div&gt;取余音/余部&lt;/div&gt;\" vertex=\"1\">\n          <mxGeometry height=\"52\" width=\"164\" x=\"762\" y=\"200\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"eG_PBudTReNnEHQEZ--a-1\" edge=\"1\" parent=\"1\" source=\"n5\" style=\"endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;\" target=\"SCeTXCAhtAS3620XeC6b-2\" value=\"\">\n          <mxGeometry height=\"50\" relative=\"1\" width=\"50\" as=\"geometry\">\n            <Array as=\"points\">\n              <mxPoint x=\"730\" y=\"196\" />\n              <mxPoint x=\"730\" y=\"226\" />\n            </Array>\n            <mxPoint x=\"360\" y=\"400\" as=\"sourcePoint\" />\n            <mxPoint x=\"750\" y=\"290\" as=\"targetPoint\" />\n          </mxGeometry>\n        </mxCell>\n        <mxCell id=\"eG_PBudTReNnEHQEZ--a-2\" edge=\"1\" parent=\"1\" source=\"n4\" style=\"endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;\" target=\"n5\" value=\"\">\n          <mxGeometry height=\"50\" relative=\"1\" width=\"50\" as=\"geometry\">\n            <mxPoint x=\"340\" y=\"130\" as=\"sourcePoint\" />\n            <mxPoint x=\"394\" y=\"160\" as=\"targetPoint\" />\n          </mxGeometry>\n        </mxCell>\n        <mxCell id=\"6g-fU2hpWKhTVYu14XGS-1\" parent=\"1\" style=\"text;html=1;align=left;verticalAlign=top;fontSize=12;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#5a4e44;\" value=\"&lt;b&gt;读图&lt;/b&gt;&lt;br&gt;「规则 N」→ 余部综合规则第 N 条&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(90, 78, 68), rgb(177, 167, 158));&quot;&gt;虚线框 → 首选/次选余音&lt;/span&gt;&lt;/div&gt;\" vertex=\"1\">\n          <mxGeometry height=\"86\" width=\"184\" x=\"752\" y=\"537.5\" as=\"geometry\" />\n        </mxCell>\n        <mxCell id=\"6g-fU2hpWKhTVYu14XGS-2\" edge=\"1\" parent=\"1\" source=\"n17\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;orthogonalLoop=1;strokeColor=#5a4e44;strokeWidth=1;endArrow=block;endFill=1;endSize=6;fontSize=11;fontFamily=Helvetica,Arial,&#39;Microsoft YaHei&#39;,&#39;PingFang SC&#39;,&#39;Hiragino Sans GB&#39;,&#39;Noto Sans CJK SC&#39;,sans-serif;fontColor=#8a7d70;labelBackgroundColor=#fdfaf4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.227;entryY=0;entryDx=0;entryDy=0;\" target=\"n8\" value=\"被占\">\n          <mxGeometry relative=\"1\" as=\"geometry\" />\n        </mxCell>\n      </root>\n    </mxGraphModel>\n  </diagram>\n</mxfile>\n"
+  },
+  "migration": {
+    "sourcePath": "D:\\USB\\Py\\输入法\\help\\余字解析码降级链.drawio",
+    "sourceHash": "500253e17a26"
+  }
+}

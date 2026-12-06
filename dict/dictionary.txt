@@ -720,6 +720,8 @@
 垱 dh4t
 挡 dh4u
 𬍡 dh4w
+愓 dh4x
+𰐿 dh4x.
 当 dh0h
 當 dh0h.
 氐 di14
@@ -1437,6 +1439,7 @@
 梗 gg3m
 耿 gg3o
 绠 gg3s
+𬒔 gg3sk
 埂 gg3t
 鲠 gg3y
 更 gg4r
@@ -1976,6 +1979,7 @@
 嚄 ho4kc
 祸 ho4s
 濩 ho4u
+掝 ho4ug
 惑 ho4x
 謋 ho4y
 和 ho0h
@@ -2103,6 +2107,7 @@
 瓠 hu4g
 扈 hu4k
 糊 hu4m
+楛 hu4mk
 昈 hu4r
 祜 hu4s
 护 hu4u
@@ -2310,6 +2315,7 @@
 称 ig1h
 稱 ig1h.
 蛏 ig1i
+赪 ig1iv
 铛 ig1j
 噌 ig1k
 柽 ig1m
@@ -2619,6 +2625,8 @@
 教 jc1u
 峧 jc1ud
 浇 jc1uy
+憍 jc1x
+㤭 jc1x.
 鲛 jc1y
 跤 jc1z
 嚼 jc2k
@@ -2651,6 +2659,7 @@
 校 jc4m
 徼 jc4t
 教 jc4u
+潐 jc4uh
 峤 jc4uq
 觉 jc4x
 窖 jc4xg
@@ -3486,6 +3495,7 @@
 矻 ku1s
 窟 ku1x
 苦 ku3c
+楛 ku3m
 库 ku4g
 绔 ku4s
 喾 ku4x
@@ -3658,6 +3668,7 @@
 饹 le0u
 棱 lg1m
 棱 lg2m
+楞 lg2mw
 塄 lg2t
 崚 lg2u
 冷 lg3b
@@ -4045,9 +4056,9 @@
 錄 lu4iu.j
 甪 lu4k
 勠 lu4l
-盝 lu4m
-麓 lu4mg
-𫘧 lu4mi
+麓 lu4m
+盝 lu4mi
+𫘧 lu4mu
 鹭 lu4n
 僇 lu4r
 禄 lu4s
@@ -4347,6 +4358,7 @@
 墁 mj4t
 漫 mj4u
 慢 mj4x
+僈 mj4x.r
 谩 mj4y
 猫 mk1q
 毛 mk21
@@ -4372,6 +4384,7 @@
 帽 mk4j
 耄 mk4l
 冒 mk4m
+楙 mk4me
 眊 mk4mm
 瞀 mk4mu
 貌 mk4q
@@ -4521,6 +4534,7 @@
 湄 mz2ue
 嵋 mz2um
 玫 mz2w
+瑂 mz2wm
 酶 mz2y
 美 mz3h
 镁 mz3j
@@ -4898,6 +4912,7 @@
 獒 ok2q
 磝 ok2s
 敖 ok2u
+嶅 ok2uq
 滶 ok2uu
 璈 ok2w
 翱 ok2y
@@ -5189,9 +5204,10 @@
 翩 pm1y
 篇 pm1z
 骈 pm2m
+楩 pm2mr
 㛹 pm2n
-胼 pm2r
-便 pm2rg
+便 pm2r
+胼 pm2rb
 褊 pm2y
 蹁 pm2z
 𡎚 pm3t
@@ -5240,6 +5256,7 @@
 仆 pu1r
 扑 pu1u
 葡 pu2c
+蒱 pu2cb
 莆 pu2cf
 菩 pu2ck
 蒲 pu2cu
@@ -5517,6 +5534,7 @@
 遣 qm3z
 茜 qm4c
 芡 qm4cd
+蒨 qm4cr
 欠 qm4d
 椠 qm4m
 歉 qm4q
@@ -5637,6 +5655,7 @@
 榷 qt4mw
 鹊 qt4n
 确 qt4s
+碏 qt4sr
 𬒈 qt4sx
 埆 qt4t
 汋 qt4u
@@ -5667,6 +5686,8 @@
 癯 qu2b
 蕖 qu2c
 蘧 qu2cj
+軥 qu2c;
+𰺁 qu2c;.
 鼩 qu2f
 蠼 qu2i
 劬 qu2l
@@ -5741,6 +5762,7 @@
 慶 q;4g.
 磬 q;4s
 綮 q;4sh
+碃 q;4sq
 箐 q;4z
 人 rf22
 𫐓 rb2c
@@ -5809,6 +5831,7 @@
 鄀 ro4b
 若 ro4c
 叒 ro4c.k
+蒻 ro4cg
 弱 ro4g
 爇 ro4h
 婼 ro4n
@@ -6222,6 +6245,7 @@
 弹 tj2g
 镡 tj2j
 檀 tj2m
+榃 tj2mt
 昙 tj2r
 倓 tj2ry
 磹 tj2s
@@ -7186,6 +7210,7 @@
 盏 vj3m
 展 vj3s
 崭 vj3u
+搌 vj3us
 占 vj4b
 佔 vj4b.r
 蘸 vj4c
@@ -7391,6 +7416,7 @@
 靺 wa4y.g
 哇 wa0k
 瘟 wf1b
+辒 wf1c
 榅 wf1m
 温 wf1u
 鳁 wf1y
@@ -7991,6 +8017,7 @@
 瑄 xr1w
 愃 xr1x
 谖 xr1y
+翾 xr1yw
 痃 xr2b
 玄 xr2d
 旋 xr2f
@@ -8244,6 +8271,7 @@
 邮 yb2b
 疣 yb2by
 莜 yb2c
+𬨎 yb2cd
 莸 yb2cq
 蝣 yb2i
 蝤 yb2iq
@@ -8370,6 +8398,7 @@
 颐 yi2i
 咦 yi2k
 眙 yi2m
+椸 yi2mu
 姨 yi2n
 匜 yi2o
 仪 yi2r
@@ -8850,6 +8879,7 @@
 姻 yn1n
 殷 yn1p
 氤 yn1q
+歅 yn1qx
 音 yn1r
 𬘡 yn1s
 堙 yn1t
@@ -9098,6 +9128,7 @@
 寓 yu4bt
 芋 yu4c
 蔚 yu4cc
+蓣 yu4ci
 尉 yu4cs.u
 豫 yu4d
 煜 yu4h
@@ -9245,6 +9276,7 @@
 兹 zi1d
 锱 zi1j
 咨 zi1k
+觜 zi1kc
 嗞 zi1kd
 吱 zi1kv
 粢 zi1m

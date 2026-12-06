@@ -276,6 +276,7 @@
 定义 d;yi
 订阅 d;yt
 达到 dadk
+大腹便便 dafupmp dfpp
 大概 dagl
 大会 dahv
 大家 dajw
@@ -959,6 +960,8 @@
 竟然 j;rj
 精神 j;uf
 竞争 j;vg
+静止 j;vi
+精致 j;vi4
 经营 j;y;
 精英 j;y;1
 晶莹 j;y;2
@@ -1079,6 +1082,7 @@
 缄默 jmmo4
 检票 jmpc
 键盘 jmpj
+剪切 jmqx
 箭头 jmtb
 简体 jmti
 健体 jmti3
@@ -1502,6 +1506,8 @@
 拍摄 plue
 排序 plxu
 偏好 pmhk
+偏执 pmvi
+胼胝体 pmvit
 偏向 pmxd
 便宜 pmyi
 偏移 pmyi2
@@ -2261,6 +2267,7 @@
 指导 vidk3
 直到 vidk4
 制度 vidu
+脂肪 vifh
 支付 vifu
 制服 vifu2
 支付宝 vifub
@@ -2319,6 +2326,7 @@
 战略 vjlt
 ㇯ vjm.
 沾染 vjrj
+粘贴 vjtx
 这就是 vju
 展示 vjui
 沾湿 vjui1

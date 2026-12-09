@@ -315,6 +315,7 @@
 蕃 bo1cf
 剥 bo1d
 钵 bo1j
+𬭛 bo1ju
 啵 bo1k
 哱 bo1kz
 砵 bo1s
@@ -349,6 +350,7 @@
 浡 bo2uz
 舶 bo2v
 袯 bo2y
+鲌 bo2yb
 箔 bo2z
 跛 bo3z
 簸 bo3zq
@@ -507,6 +509,7 @@
 蚕 cj2i
 惭 cj2x
 黪 cj3h
+䅟 cj3hs
 惨 cj3x
 灿 cj4h
 粲 cj4m
@@ -783,6 +786,7 @@
 单 dj15
 單 dj15.
 郸 dj1b
+瘅 dj1bd
 殚 dj1d
 眈 dj1m
 耽 dj1o
@@ -1432,6 +1436,7 @@
 庚 gg1g
 羹 gg1h
 耕 gg1n
+鹒 gg1ng
 更 gg1r
 浭 gg1u
 颈 gg3i
@@ -1586,6 +1591,7 @@
 琯 gr3w
 鳤 gr3y
 管 gr3z
+筦 gr3zw
 贯 gr4b
 毌 gr4b.t
 冠 gr4d
@@ -2044,6 +2050,7 @@
 荭 hs2cs
 竑 hs2d
 弘 hs2g
+谼 hs2gg
 虹 hs2i
 𫟹 hs2j
 𬭎 hs2jb
@@ -2710,6 +2717,7 @@
 稽 ji1hy
 𮂱 ji1hy.
 𫓯 ji1j
+𫓹 ji1jq
 叽 ji1k
 唧 ji1kj
 咭 ji1kk
@@ -2864,6 +2872,7 @@
 枧 jm3mm
 睑 jm3mr
 俭 jm3r
+暕 jm3rm
 碱 jm3s
 捡 jm3u
 拣 jm3uj
@@ -3108,6 +3117,7 @@
 雎 ju1w
 琚 ju1ws
 裾 ju1y
+𬶋 ju1yl
 趄 ju1z
 菊 ju2c
 焗 ju2h
@@ -3219,6 +3229,7 @@
 杰 jx2h
 羯 jx2hh
 颉 jx2i
+蜐 jx2il
 劫 jx2l
 劼 jx2lk
 睫 jx2m
@@ -3244,6 +3255,7 @@
 芥 jx4c
 藉 jx4cn
 戒 jx4g
+骱 jx4gr
 蚧 jx4i
 解 jx4k
 介 jx4r
@@ -3455,7 +3467,8 @@
 焜 kp1h
 锟 kp1j
 婫 kp1n
-鶤 kp1n;
+鹍 kp1nr
+鶤 kp1nr.j
 髡 kp1p
 昆 kp1r
 坤 kp1t
@@ -3586,6 +3599,7 @@
 娄 lb2n
 耧 lb2nn
 偻 lb2r
+𦝼 lb2rn
 𪣻 lb2t
 溇 lb2u
 搂 lb3u
@@ -4012,6 +4026,7 @@
 垄 ls3t
 拢 ls3u
 笼 ls3z
+𬕂 ls3zg
 弄 ls4c
 哢 ls4k
 圙 lt4g
@@ -4747,8 +4762,10 @@
 啮 nx4k
 嗫 nx4ko
 臬 nx4m
+𫔶 nx4mm
 聂 nx4o
 涅 nx4u
+嵲 nx4um
 孽 nx4z
 蹑 nx4zo
 女 ny34
@@ -5367,6 +5384,7 @@
 蜣 qd1i
 锵 qd1j
 镪 qd1jg
+锖 qd1jq
 呛 qd1k
 枪 qd1m
 戕 qd1p
@@ -6129,6 +6147,7 @@
 鞳 ta4g
 榻 ta4m
 闼 ta4md
+阘 ta4mr
 拓 ta4u
 挞 ta4ud
 漯 ta4ul
@@ -6180,6 +6199,7 @@
 汤 th1u
 蹚 th1z
 鄌 th2b
+䣘 th2bt
 唐 th2g
 螳 th2i
 镗 th2j
@@ -6244,6 +6264,7 @@
 郯 tj2by
 弹 tj2g
 镡 tj2j
+锬 tj2jy
 檀 tj2m
 榃 tj2mt
 昙 tj2r
@@ -6353,6 +6374,7 @@
 沱 to2u
 鼍 to2y
 酡 to2yb
+𬶍 to2yt
 跎 to2z
 庹 to3g
 椭 to3m
@@ -6555,6 +6577,7 @@
 拾 ue4uh
 赦 ue4ui
 摄 ue4un
+滠 ue4uo
 慑 ue4x
 设 ue4y
 申 uf15
@@ -6910,6 +6933,7 @@
 眨 va3m
 砟 va3s
 拃 va3u
+鲊 va3y
 乍 va41
 痄 va4b
 炸 va4h
@@ -7194,6 +7218,7 @@
 识 vi4y
 識 vi4y.
 踬 vi4z
+跱 vi4zs
 占 vj1b
 旃 vj1f
 粘 vj1m
@@ -8285,6 +8310,7 @@
 游 yb2uf
 浟 yb2uu
 鱿 yb2y
+鲉 yb2yy
 酉 yb30
 卣 yb3b
 莠 yb3c
@@ -8332,6 +8358,7 @@
 晔 ye4rh
 液 ye4u
 掖 ye4ud
+馌 ye4uh
 谒 ye4y
 央 yh16
 殃 yh1d
@@ -8921,6 +8948,7 @@
 唷 yo1kr
 哟 yo0k
 赟 yp1b
+煴 yp1h
 𫖳 yp1i
 氲 yp1q
 晕 yp1r
@@ -8936,6 +8964,7 @@
 沄 yp2u
 涢 yp2uk
 筠 yp2z
+筼 yp2zk
 陨 yp3b
 殒 yp3d
 狁 yp3q
@@ -8997,6 +9026,7 @@
 愿 yr4x
 怨 yr4xt
 痈 ys1b
+鄘 ys1bg
 庸 ys1g
 镛 ys1j
 佣 ys1r

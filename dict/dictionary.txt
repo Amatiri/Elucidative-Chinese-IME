@@ -211,6 +211,7 @@
 坂 bj3t
 半 bj45
 瓣 bj4g
+靽 bj4gb
 办 bj4l
 辦 bj4l.
 柈 bj4m
@@ -403,6 +404,7 @@
 辈 bz4c
 蓓 bz4cr
 鞴 bz4g
+鞁 bz4gp
 焙 bz4h
 钡 bz4j
 鐾 bz4jx
@@ -775,6 +777,7 @@
 娣 di4n
 媂 di4nj
 缔 di4s
+禘 di4sd
 碲 di4sj
 地 di4t
 玓 di4w
@@ -1415,6 +1418,7 @@
 膈 ge2r
 塥 ge2t
 搁 ge2u
+滆 ge2uk
 个 ge31
 葛 ge3c
 合 ge3k
@@ -1899,6 +1903,7 @@
 阚 hj3m
 罕 hj3w
 菡 hj4c
+蔊 hj4ch
 焊 hj4h
 颔 hj4i
 旱 hj4r
@@ -1908,6 +1913,7 @@
 汗 hj4ug
 捍 hj4ur
 扞 hj4us
+撖 hj4uu
 撼 hj4ux
 瀚 hj4uy
 憾 hj4x
@@ -2351,6 +2357,7 @@
 惩 ig2x
 诚 ig2y
 裎 ig2yk
+酲 ig2yw
 庱 ig3g
 骋 ig3m
 裎 ig3y
@@ -2546,6 +2553,7 @@
 舂 is1f
 充 is1o
 涌 is1u
+摏 is1uf
 㳘 is1uo
 艟 is1v
 珫 is1w
@@ -2668,6 +2676,7 @@
 教 jc4u
 潐 jc4uh
 峤 jc4uq
+滘 jc4uw
 觉 jc4x
 窖 jc4xg
 酵 jc4y
@@ -2746,6 +2755,7 @@
 羁 ji1wg
 讥 ji1y
 期 ji1yq
+𫌀 ji1yz
 跻 ji1z
 齐 ji1z.q
 笄 ji1zk
@@ -2767,6 +2777,7 @@
 楫 ji2mq
 嫉 ji2n
 姞 ji2nk
+耤 ji2nx
 佶 ji2r
 伋 ji2rj
 级 ji2s
@@ -2877,6 +2888,7 @@
 捡 jm3u
 拣 jm3uj
 謇 jm3y
+谫 jm3yd
 裥 jm3ym
 简 jm3z
 蹇 jm3zb
@@ -2951,7 +2963,9 @@
 墐 jn4t
 浸 jn4u
 浕 jn4um
+溍 jn4ur
 琎 jn4w
+瑨 jn4wr
 近 jn4z
 进 jn4zw
 菌 jp1c
@@ -3431,6 +3445,7 @@
 阚 kj4mu
 磡 kj4s
 衎 kj4t
+墈 kj4tl
 崁 kj4u
 尻 kk1s
 丂 kk37
@@ -6669,6 +6684,7 @@
 浉 ui1ur
 诗 ui1y
 詩 ui1y.
+酾 ui1yl
 十 ui25
 实 ui2b
 實 ui2b.
@@ -7034,6 +7050,7 @@
 溱 vf1u
 浈 vf1ub
 珍 vf1w
+瑧 vf1wq
 甄 vf1wt
 箴 vf1z
 疹 vf3b
@@ -7122,6 +7139,7 @@
 吱 vi1ks
 枝 vi1m
 栀 vi1mo
+榰 vi1mq
 卮 vi1o
 肢 vi1r
 胝 vi1rd
@@ -7129,6 +7147,7 @@
 支 vi1s
 祗 vi1sd
 织 vi1sk
+禔 vi1su
 知 vi1u
 泜 vi1ud
 汁 vi1us
@@ -7205,6 +7224,7 @@
 治 vi4u
 掷 vi4ub
 滞 vi4ud
+滍 vi4ui
 峙 vi4us
 致 vi4ut
 挚 vi4uu
@@ -7620,6 +7640,7 @@
 偎 wz1r
 微 wz1t
 巍 wz1u
+溦 wz1uu
 鳂 wz1y
 逶 wz1z
 倭 wz1z.
@@ -7730,6 +7751,7 @@
 校 xc4m
 效 xc4u
 涍 xc4ul
+滧 xc4uu
 敩 xc4ux
 笑 xc4z
 咲 xc4z.j
@@ -7845,10 +7867,12 @@
 席 xi2g
 觋 xi2j
 檄 xi2m
+𫘬 xi2mv
 媳 xi2n
 嶍 xi2u
 袭 xi2y
 葸 xi3c
+蓰 xi3ct
 铣 xi3j
 喜 xi3k
 枲 xi3m
@@ -8198,6 +8222,7 @@
 燮 xx4k
 解 xx4kd
 械 xx4m
+榍 xx4ms
 榭 xx4mu
 𬹼 xx4n
 獬 xx4q
@@ -8866,6 +8891,7 @@
 尧 yk2g
 铫 yk2j
 姚 yk2n
+媱 yk2nf
 爻 yk2p
 猺 yk2q
 肴 yk2r
@@ -8909,8 +8935,10 @@
 歅 yn1qx
 音 yn1r
 𬘡 yn1s
+禋 yn1sx
 堙 yn1t
 洇 yn1u
+溵 yn1up
 愔 yn1x
 𬤇 yn1y
 寅 yn2b
@@ -9002,7 +9030,9 @@
 员 yr2k
 員 yr2k.
 橼 yr2m
+𫘪 yr2mc
 媛 yr2n
+嫄 yr2nc
 妧 yr2no
 元 yr2o
 猿 yr2q

@@ -207,6 +207,7 @@
 乑 bvs
 爫 bvw
 罒 bwx
+㓁 bwxd
 𰃮 bxd
 覀 bxi
 襾 bxiy
@@ -1376,6 +1377,7 @@
 弥补 mibu
 密布 mibu4
 密度 midu
+米饭 mifj
 米哈游 mihay
 曼波 mjbo1
 满足 mjzu
@@ -1888,6 +1890,7 @@
 特别 tebx
 特点 tedm
 特朗普 telhp
+特殊 teuu
 特征 tevg
 疼痛 tgts
 醍醐灌顶 thgd tihugrd
@@ -2860,6 +2863,7 @@
 原先 yrxm
 愿意 yryi
 原因 yryn
+原则 yrze
 涌动 ysds
 用户 yshu
 拥护 yshu4

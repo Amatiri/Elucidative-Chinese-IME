@@ -112,6 +112,7 @@
 包络 bklo4
 保留 bklq
 报名 bkm;
+爆米花 bkmih
 保证 bkvg
 保障 bkvh
 报纸 bkvi
@@ -1037,6 +1038,7 @@
 纪录 jilu4
 纪录片 jilup
 技能 jing
+技巧 jiqc
 机器 jiqi
 极其 jiqi2
 集权 jiqr
@@ -1254,6 +1256,8 @@
 领域 l;yu
 拉风 lafg
 拉缝 lafg4
+拉长 laih
+腊肠 laih2
 垃圾 laji
 了解 lcjx
 了结 lcjx2
@@ -1777,6 +1781,7 @@
 ソ rsok
 す rsu
 ス rsuk
+荣幸 rsx;
 容易 rsyi
 荣誉 rsyu
 冗余 rsyu2

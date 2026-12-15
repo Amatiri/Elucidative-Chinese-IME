@@ -1,5 +1,6 @@
 import os
 import tempfile
+from typing import NamedTuple
 from config import DATA_FILE
 from manager.dictionary import load_dictionary
 from manager.file_processor import process_file
@@ -14,6 +15,19 @@ PENDING_PINYIN_FILE = os.path.join(os.path.dirname(DATA_FILE), "待录入_拼音
 # 辅表音码格式，与 load_pending_entries() 的校验口径一致
 _AUX_CODE_RE = re.compile(r"[a-z][a-z;][0-9]")
 BATCH_SIZE = 10
+
+
+class PendingTableStatus(NamedTuple):
+    """待录入主辅表的只读检查结果。"""
+    pending_entries: list
+    full_dict: dict
+    main_chars: list
+    aux_chars: list
+    aux_only: list
+    main_only: list
+    aux_exists: bool
+    warnings: list
+
 
 final_dict = {
     "q": ["iu"], "w": ["ia", "ua"], "e": ["e"], "r": ["uan", "er"],
@@ -215,34 +229,196 @@ def batch_abc_zone_lines(pending_list, full_dict):
     return lines
 
 
+def inspect_pending_tables():
+    """只读检查主辅表：待录条目、主表/辅表各自独有的字及格式告警。
+
+    pending_entries 为全部尚未写入码表的辅表条目（不受 BATCH_SIZE 截断），
+    供下限提示和 --batch-abc 共用；本函数不读写任何文件。
+    """
+    existing_dict, full_dict = load_dictionary()
+
+    main_chars = []
+    if os.path.exists(PENDING_FILE):
+        main_chars = list(dict.fromkeys(extract_chinese(_read_text(PENDING_FILE))))
+
+    aux_entries = []
+    warnings = []
+    aux_exists = os.path.exists(PENDING_PINYIN_FILE)
+    if aux_exists:
+        with open(PENDING_PINYIN_FILE, encoding='utf-8-sig') as f:
+            for line in f:
+                line = line.strip()
+                if not line:
+                    continue
+                parts = re.split(r'[\t ]+', line, maxsplit=1)
+                if len(parts) != 2 or not _AUX_CODE_RE.fullmatch(parts[1].strip()):
+                    warnings.append(f"跳过格式异常行(应为「汉字 空格 音码」)：{line}")
+                    continue
+                aux_entries.append((parts[0].strip(), parts[1].strip()))
+
+    aux_chars = list(dict.fromkeys(hanzi for hanzi, _ in aux_entries))
+    main_set, aux_set = set(main_chars), set(aux_chars)
+    aux_only = [hanzi for hanzi in aux_chars if hanzi not in main_set]
+    main_only = [hanzi for hanzi in main_chars if hanzi not in aux_set]
+    pending_entries = [
+        entry for entry in aux_entries if entry not in existing_dict
+    ]
+    return PendingTableStatus(
+        pending_entries=pending_entries,
+        full_dict=full_dict,
+        main_chars=main_chars,
+        aux_chars=aux_chars,
+        aux_only=aux_only,
+        main_only=main_only,
+        aux_exists=aux_exists,
+        warnings=warnings,
+    )
+
+
+def pending_mismatch_lines(status):
+    """生成主辅表不一致的提示行；两表一致时返回空列表。"""
+    if not status.aux_only and not status.main_only:
+        return []
+    lines = ["待录入主表与辅表不一致："]
+    if status.aux_only:
+        lines.append(
+            f"  辅表有、主表没有的字（{len(status.aux_only)}）：{''.join(status.aux_only)}"
+        )
+    if status.main_only:
+        lines.append(
+            f"  主表有、辅表没有的字（{len(status.main_only)}）：{''.join(status.main_only)}"
+        )
+    return lines
+
+
 def load_pending_entries():
     """从 待录入_拼音.txt 读取「汉字 音码」条目，音码严格采用表中给出的值。
 
     与 generate_pending_list 的区别：不再用 pypinyin 生成音码；
     已录入码表的条目直接跳过，取前 BATCH_SIZE 条。
-    返回 (待录入列表, 条目数, 完整词典)。
+    返回 (待录入列表, 条目数, 完整词典)；条目数仍为本次实际加载的条数。
     """
-    existing_dict, full_dict = load_dictionary()
-    if not os.path.exists(PENDING_PINYIN_FILE):
+    status = inspect_pending_tables()
+    for message in status.warnings:
+        print(message)
+    if not status.aux_exists:
         print(f"待录入拼音表不存在：{PENDING_PINYIN_FILE}")
-        return [], 0, full_dict
-    pending_list = []
-    with open(PENDING_PINYIN_FILE, encoding='utf-8-sig') as f:
-        for line in f:
-            line = line.strip()
-            if not line:
-                continue
-            parts = re.split(r'[\t ]+', line, maxsplit=1)
-            if len(parts) != 2 or not re.fullmatch(r'[a-z][a-z;][0-9]', parts[1].strip()):
-                print(f"跳过格式异常行(应为「汉字 空格 音码」)：{line}")
-                continue
-            hanzi, abc_code = parts[0].strip(), parts[1].strip()
-            if (hanzi, abc_code) in existing_dict:
-                continue
-            pending_list.append((hanzi, abc_code))
-            if len(pending_list) >= BATCH_SIZE:
-                break
-    return pending_list, len(pending_list), full_dict
+        return [], 0, status.full_dict
+    pending_list = status.pending_entries[:BATCH_SIZE]
+    return pending_list, len(pending_list), status.full_dict
+
+
+def _run_pending_sync():
+    """在函数内懒加载并写回同步脚本，避免 batch_entry 与 sync 顶层循环导入。"""
+    try:
+        from agent_workspace import sync_pending_pinyin
+    except Exception as exc:
+        print(f"无法导入 sync_pending_pinyin.py：{exc}")
+        return False
+    try:
+        sync_pending_pinyin.sync(write=True)
+    except SystemExit as exc:
+        print(f"\n同步未完成（sync_pending_pinyin.py 退出码 {exc.code}），请检查上方提示。")
+        return False
+    except Exception as exc:
+        print(f"运行 sync_pending_pinyin.py 失败：{exc}")
+        return False
+    return True
+
+
+def _ask_run_pending_sync():
+    """询问是否代运行同步；返回是否已成功同步。"""
+    try:
+        answer = input(
+            "是否由程序代运行 sync_pending_pinyin.py 并写回辅表？(y/n): "
+        ).strip().lower()
+    except (EOFError, KeyboardInterrupt):
+        print("\n未运行同步。")
+        return False
+    if answer not in ("y", "yes"):
+        print("未运行同步。请先运行一遍 sync_pending_pinyin.py 再录入。")
+        return False
+    if _run_pending_sync():
+        print("同步完成，未执行录入；请重新输入 txt 开始录入。")
+        return True
+    print("同步失败，未执行录入；请检查上方提示并手动运行 sync_pending_pinyin.py。")
+    return False
+
+
+def _prompt_add_pending_chars():
+    """条目为 0 时，一次性读取汉字并追加到主表；不执行录入。"""
+    try:
+        raw = input("请一次性输入要补充到 待录入.txt 的批量汉字（直接回车取消）: ")
+    except (EOFError, KeyboardInterrupt):
+        print("\n未补充汉字。")
+        return False
+
+    chars = list(dict.fromkeys(extract_chinese(raw)))
+    if not chars:
+        print("未检测到汉字，未写入 待录入.txt。")
+        return False
+
+    try:
+        existing_text = _read_text(PENDING_FILE) if os.path.exists(PENDING_FILE) else ""
+    except OSError as exc:
+        print(f"读取 待录入.txt 失败：{exc}")
+        return False
+    existing_chars = list(dict.fromkeys(extract_chinese(existing_text)))
+    existing_set = set(existing_chars)
+    new_chars = [hanzi for hanzi in chars if hanzi not in existing_set]
+    if not new_chars:
+        print("输入的字均已在 待录入.txt 中，未重复写入。")
+        return False
+
+    try:
+        _atomic_write_text(PENDING_FILE, "".join(existing_chars + new_chars))
+    except OSError as exc:
+        print(f"写入 待录入.txt 失败：{exc}")
+        return False
+    preview = "".join(new_chars[:30]) + ("…" if len(new_chars) > 30 else "")
+    print(f"已写入 待录入.txt（新增 {len(new_chars)} 字：{preview}），未执行录入。")
+    return True
+
+
+def prepare_pending_txt_entry():
+    """准备 txt 批量录入：检查条目下限与主辅表一致性。
+
+    返回 (本次待录列表, 条数, 完整词典)；需要先补字或同步时返回 None，
+    调用方回到输入提示，不执行录入。
+    """
+    status = inspect_pending_tables()
+    for message in status.warnings:
+        print(message)
+
+    if not status.aux_exists:
+        print(f"待录入拼音表不存在：{PENDING_PINYIN_FILE}")
+        print("请先准备待录入_拼音.txt 并运行一遍 sync_pending_pinyin.py 再录入。")
+        return None
+
+    mismatch = pending_mismatch_lines(status)
+    if mismatch:
+        for line in mismatch:
+            print(line)
+        print("需先运行一遍 sync_pending_pinyin.py 同步两表后再录入。")
+        _ask_run_pending_sync()
+        return None
+
+    total = len(status.pending_entries)
+    if total == 0:
+        print("待录入拼音表当前可录入条目为 0 条（表为空或均已录入）。")
+        print("可以一次性输入批量汉字补充到 待录入.txt；本次不会执行录入。")
+        if _prompt_add_pending_chars():
+            print("需先运行一遍 sync_pending_pinyin.py 生成/对齐待录入_拼音.txt 后再录入。")
+            _ask_run_pending_sync()
+        return None
+
+    if total < BATCH_SIZE:
+        print(f"提示：待录入拼音表可录入条目仅 {total} 条，少于 {BATCH_SIZE} 条；"
+              "本次将按现有条目录入。")
+        print("如需补足，请先在 待录入.txt 追加汉字并运行一遍 sync_pending_pinyin.py。")
+
+    pending_list = status.pending_entries[:BATCH_SIZE]
+    return pending_list, len(pending_list), status.full_dict
 
 
 def handle_conflict(han_zi, abc_code, check_list, full_code, modified_entries):
@@ -450,11 +626,10 @@ def batch_add_entries():
         if not user_input:
             return
         if user_input == 'txt':
-            pending_list, count, full_dict = load_pending_entries()
-            if not count:
-                print("待录入拼音表无可录条目(表为空或均已录入),请重新输入:")
-                pending_list = None
+            prepared = prepare_pending_txt_entry()
+            if prepared is None:
                 continue
+            pending_list, count, full_dict = prepared
             from_file = True
             print(f"待录入拼音表 {count} 条：" + ' '.join(h + c for h, c in pending_list))
             break

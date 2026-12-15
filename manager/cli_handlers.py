@@ -5,8 +5,11 @@ import tempfile
 import webbrowser
 from pathlib import Path
 from .dictionary import ensure_data_file, query_chars, load_dictionary
-from .batch_entry import (batch_add_entries, generate_pending_list,
-                          load_pending_entries, extract_chinese, batch_abc_zone_lines)
+from .batch_entry import (
+    BATCH_SIZE, PENDING_PINYIN_FILE, batch_add_entries, generate_pending_list,
+    extract_chinese, batch_abc_zone_lines, inspect_pending_tables,
+    pending_mismatch_lines,
+)
 from .single_entry import single_add_entry, modify_entry
 from .abc_analyzer import interactive_mode, analyze_abc_zone
 from .file_processor import main_menu, sort_file_by_second_part, process_file
@@ -134,10 +137,31 @@ def handle_batch_abc(args):
         raise OperationError("--batch-abc 需要提供汉字串或 txt。")
 
     if raw == "txt":
-        pending_list, count, full_dict = load_pending_entries()
-        if not count:
-            print("待录入拼音表无可显示条目（表为空或均已录入）。")
+        status = inspect_pending_tables()
+        for message in status.warnings:
+            print(message)
+        if not status.aux_exists:
+            print(f"待录入拼音表不存在：{PENDING_PINYIN_FILE}")
+            print("请先准备辅表并运行一遍 sync_pending_pinyin.py 后再查询。")
             return
+
+        mismatch = pending_mismatch_lines(status)
+        if mismatch:
+            for line in mismatch:
+                print(line)
+            print("请先运行一遍 sync_pending_pinyin.py 同步两表后再录入；"
+                  "--batch-abc 只查不写，未运行同步。")
+
+        total = len(status.pending_entries)
+        if total == 0:
+            print("待录入拼音表当前可显示条目为 0 条（表为空或均已录入）。")
+            print("--batch-abc 只查不写：未请求补充汉字，未写入或同步待录入表。")
+            return
+        if total < BATCH_SIZE:
+            print(f"提示：待录入拼音表可显示条目仅 {total} 条，少于 {BATCH_SIZE} 条。")
+
+        pending_list = status.pending_entries[:BATCH_SIZE]
+        full_dict = status.full_dict
     else:
         chars = extract_chinese(raw)
         if not chars:

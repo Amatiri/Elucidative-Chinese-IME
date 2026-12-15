@@ -1776,6 +1776,7 @@
 堠 hb4t
 垕 hb4tk
 鲎 hb4y
+鲘 hb4yk
 逅 hb4z
 荒 hd1c
 肓 hd1r
@@ -1844,6 +1845,7 @@
 贺 he4b
 荷 he4c
 和 he4h
+熇 he4hg
 赫 he4i
 吓 he4k
 喝 he4kr
@@ -2682,6 +2684,7 @@
 教 jc4u
 潐 jc4uh
 峤 jc4uq
+漖 jc4uu
 滘 jc4uw
 觉 jc4x
 窖 jc4xg
@@ -3216,6 +3219,7 @@
 恝 jw2x
 袷 jw2y
 甲 jw35
+瘕 jw3b
 斝 jw3d
 钾 jw3j
 槚 jw3m
@@ -3329,6 +3333,7 @@
 劲 j;4l
 婧 j;4n
 靓 j;4q
+獍 j;4qy
 胫 j;4r
 倞 j;4rd
 经 j;4s
@@ -3996,6 +4001,7 @@
 刘 lq2d
 旒 lq2f
 㐬 lq2f.d
+飗 lq2ft
 鎏 lq2j
 镏 lq2jt
 镠 lq2jy
@@ -6964,6 +6970,7 @@
 砟 va3s
 拃 va3u
 鲊 va3y
+鲝 va3yh
 乍 va41
 痄 va4b
 炸 va4h
@@ -7300,6 +7307,7 @@
 罩 vk4w
 诏 vk4y
 肇 vk4yh
+𬶐 vk4yo
 赵 vk4z
 笊 vk4zv
 摘 vl1u
@@ -8825,6 +8833,7 @@
 墕 yj1t
 淹 yj1u
 崦 yj1ud
+漹 yj1uh
 湮 yj1ut
 恹 yj1x
 严 yj27
@@ -9279,6 +9288,7 @@
 瀛 y;2u
 荥 y;2uc
 溁 y;2ur
+潆 y;2us
 滢 y;2uy
 莹 y;2w
 迎 y;2z

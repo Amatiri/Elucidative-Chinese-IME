@@ -2128,6 +2128,7 @@
 扈 hu4k
 糊 hu4m
 楛 hu4mk
+嫭 hu4n
 昈 hu4r
 祜 hu4s
 护 hu4u
@@ -2190,6 +2191,7 @@
 诲 hv4y
 翙 hv4ys
 讳 hv4yw
+𬤝 hv4yx
 花 hw1c
 哗 hw1k
 砉 hw1s
@@ -2425,6 +2427,7 @@
 坻 ii2t
 墀 ii2tx
 持 ii2u
+漦 ii2uw
 池 ii2uy
 迟 ii2z
 篪 ii2zh
@@ -2571,6 +2574,7 @@
 种 is2h
 虫 is2k
 崇 is2u
+漴 is2uu
 宠 is3b
 冲 is4b
 铳 is4j
@@ -3185,6 +3189,7 @@
 聚 ju4v
 瞿 ju4w
 惧 ju4x
+窭 ju4xl
 讵 ju4y
 距 ju4z
 遽 ju4zh
@@ -3657,6 +3662,7 @@
 缭 lc2s
 撩 lc2u
 潦 lc2ux
+漻 lc2uy
 辽 lc2z
 了 lc31
 蓼 lc3c
@@ -3851,6 +3857,7 @@
 榄 lj3m
 缆 lj3s
 揽 lj3u
+漤 lj3un
 罱 lj3w
 懒 lj3x
 烂 lj4h
@@ -3874,7 +3881,8 @@
 落 lk4c
 烙 lk4h
 唠 lk4k
-耢 lk4n
+嫪 lk4n
+耢 lk4nl
 络 lk4s
 涝 lk4u
 潦 lk4ux
@@ -4049,6 +4057,7 @@
 昽 ls2r
 砻 ls2s
 泷 ls2u
+漋 ls2ub
 珑 ls2w
 窿 ls2x
 胧 ls2y
@@ -5427,6 +5436,7 @@
 玱 qd1w
 跄 qd1z
 蔷 qd2c
+蔃 qd2cg
 强 qd2g
 強 qd2g.
 彊 qd2g.t
@@ -5616,6 +5626,7 @@
 溱 qn2uh
 琴 qn2w
 覃 qn2x
+慬 qn2xj
 寝 qn3b
 寢 qn3b.
 𪧇 qn3b.p
@@ -5654,6 +5665,7 @@
 仇 qq2rj
 泅 qq2u
 球 qq2w
+璆 qq2wy
 裘 qq2y
 訄 qq2yj
 遒 qq2z
@@ -5720,6 +5732,7 @@
 蛆 qu1i
 蛐 qu1iq
 驱 qu1m
+麹 qu1ml
 㭕 qu1mt
 区 qu1o
 胠 qu1r
@@ -6588,6 +6601,7 @@
 孀 ud1n
 礵 ud1s
 泷 ud1u
+漴 ud1ui
 爽 ud36
 灀 ud4u
 赊 ue1b
@@ -6822,6 +6836,7 @@
 禅 uj4s
 缮 uj4sk
 𫮃 uj4t
+墡 uj4tk
 擅 uj4u
 汕 uj4uu
 讪 uj4y
@@ -7067,6 +7082,7 @@
 胗 vf1rr
 砧 vf1s
 祯 vf1sb
+禛 vf1ss
 臻 vf1t
 溱 vf1u
 浈 vf1ub
@@ -7342,6 +7358,7 @@
 𬸦 vo2n
 晫 vo2r
 斫 vo2s
+禚 vo2sg
 浊 vo2u
 汋 vo2uu
 擢 vo2uw
@@ -7486,6 +7503,7 @@
 哇 wa0k
 瘟 wf1b
 辒 wf1c
+蕰 wf1cu
 榅 wf1m
 温 wf1u
 鳁 wf1y
@@ -9183,8 +9201,10 @@
 瑜 yu2w
 玙 yu2wy
 愚 yu2x
+窬 yu2xd
 愉 yu2xr
 谀 yu2y
+褕 yu2yr
 逾 yu2z
 竽 yu2zy
 雨 yu35

@@ -111,6 +111,7 @@
 包括 bkko
 包络 bklo4
 保留 bklq
+暴露 bklu
 报名 bkm;
 爆米花 bkmih
 保证 bkvg
@@ -361,6 +362,7 @@
 （） dkzy
 代表 dlbc
 贷款 dlkr
+代劳 dllk
 带来 dlll
 代码 dlma
 代替 dlti
@@ -547,6 +549,7 @@
 负责 fuze
 非常 fzih
 飞机 fzji
+飞蛾 fzoe
 肥胖 fzph
 α gal
 Α galc
@@ -652,6 +655,7 @@
 Ψ gpsc
 关闭 grbi
 观测 grce
+鳏寡孤独 grgwgud gggd
 ρ grh
 Ρ grhc
 观察 gria
@@ -1145,6 +1149,7 @@
 角色 jtse
 决议 jtyi
 决意 jtyi4
+绝育 jtyu
 举措 juco
 聚合 juhe
 居合 juhe2
@@ -1329,6 +1334,7 @@
 流星 lqx;1
 流线 lqxm
 垄断 lsdr
+卢比 lubi3
 芦荟 luhv4
 路程 luig
 路径 luj;
@@ -1493,6 +1499,8 @@
 漂移 pcyi
 飘逸 pcyi4
 蓬勃 pgbo
+澎湖 pghu
+棚户 pghu4
 棚屋 pgwu
 朋友 pgyb
 疲惫 pibz
@@ -1576,6 +1584,7 @@
 旗帜 qivi4
 其中 qivs
 期望 qiwh
+气味 qiwz
 期许 qixu
 企业 qiye4
 歧义 qiyi
@@ -2351,6 +2360,7 @@
 照常 vkih
 照明 vkm;
 照片 vkpm
+爪哇 vkwa1
 ⿹ vl.1
 ⿽ vl.2
 ⿺ vl.3
@@ -2436,6 +2446,7 @@
 主演 vuyj3
 主要 vuyk
 ⿿ vvr.
+追忆 vvyi
 ⿻ vx.
 ˙ vyd0
 ˉ vyd1
@@ -2638,6 +2649,7 @@
 吸引 xiyn
 西藏 xizh
 洗澡 xizk
+显摆 xmbl
 现代 xmdl
 陷阱 xmj;
 先进 xmjn

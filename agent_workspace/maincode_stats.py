@@ -69,13 +69,13 @@ def main():
         median = 0
     print(f"合体字母码位 {len(letter_count)} 个 | 均值 {mean:.1f} | 中位数 {median:.1f}")
     print()
-    print(f"{'主码':<4}{'字数':>5}{'占比':>8}{'需副码率':>9}{'音区数':>6}{'单字音区率':>10}")
+    print(f"{'主码':<4}{'字数':>2}{'占比':>5}{'需副码率':>6}{'音区数':>4}{'单字音区率':>6}")
     for d, cnt in sorted(letter_count.items(), key=lambda x: x[1]):
         zones = letter_zones[d]
         single_zones = sum(1 for z in zones.values() if z == 1)
-        print(f"{d:<6}{cnt:>5}{cnt / n_compound * 100:>7.2f}%"
+        print(f"{d:>2}{cnt:>7}{cnt / n_compound * 100:>7.2f}%"
               f"{letter_sub[d] / cnt * 100:>8.2f}%"
-              f"{len(zones):>6}{single_zones / len(zones) * 100:>9.2f}%")
+              f"{len(zones):>6}{single_zones / len(zones) * 100:>10.2f}%")
     print()
     print("独体字数字主码分布:", " ".join(f"{k}:{v}" for k, v in sorted(digits.items())))
     if sys.stdin.isatty():

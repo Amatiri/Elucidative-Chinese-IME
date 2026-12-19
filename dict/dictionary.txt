@@ -324,6 +324,7 @@
 砵 bo1s
 波 bo1u
 拨 bo1uf
+嶓 bo1um
 播 bo1ut
 饽 bo1uz
 癶 bo1v
@@ -335,6 +336,7 @@
 馞 bo2h
 帛 bo2j
 铂 bo2jb
+镈 bo2jf
 钹 bo2jk
 勃 bo2l
 驳 bo2m
@@ -355,6 +357,7 @@
 袯 bo2y
 鲌 bo2yb
 箔 bo2z
+踣 bo2zk
 跛 bo3z
 簸 bo3zq
 薄 bo4c
@@ -1187,6 +1190,7 @@
 佛 fo2r
 夫 fu16
 鄜 fu1b
+尃 fu1c
 稃 fu1h
 𫓧 fu1j
 呋 fu1k
@@ -1914,6 +1918,7 @@
 颔 hj4i
 旱 hj4r
 旰 hj4rg
+暵 hj4r;
 垾 hj4t
 汉 hj4u
 汗 hj4ug
@@ -1941,6 +1946,7 @@
 濠 hk2uu
 郝 hk3b
 皓 hk4b
+皞 hk4bb
 鄗 hk4bg
 颢 hk4i
 号 hk4k
@@ -2741,6 +2747,7 @@
 𫓯 ji1j
 𫓹 ji1jq
 叽 ji1k
+觭 ji1kd
 唧 ji1kj
 咭 ji1kk
 机 ji1m
@@ -2790,6 +2797,7 @@
 楫 ji2mq
 嫉 ji2n
 姞 ji2nk
+鹡 ji2nr
 耤 ji2nx
 佶 ji2r
 伋 ji2rj
@@ -3035,6 +3043,7 @@
 僦 jq4rd
 舅 jq4t
 救 jq4u
+㠇 jq4ud
 圈 jr1g
 焆 jr1h
 镌 jr1j
@@ -3191,6 +3200,7 @@
 惧 ju4x
 窭 ju4xl
 讵 ju4y
+醵 ju4yh
 距 ju4z
 遽 ju4zh
 踞 ju4zs
@@ -3615,6 +3625,7 @@
 落 la4c
 剌 la4d
 蜡 la4i
+蝲 la4id
 镴 la4j
 腊 la4r
 臘 la4r.
@@ -4026,6 +4037,7 @@
 柳 lq3m
 绺 lq3s
 珋 lq3w
+罶 lq3wt
 六 lq43
 陆 lq43.
 镏 lq4j
@@ -5198,6 +5210,7 @@
 劈 pi3d
 否 pi3k
 吡 pi3kb
+嚭 pi3kk
 匹 pi3o
 仳 pi3r
 圮 pi3t
@@ -6215,6 +6228,7 @@
 髫 tc2p
 条 tc2u
 调 tc2y
+鲦 tc2yu
 迢 tc2z
 笤 tc2zv
 嬥 tc3n
@@ -6259,6 +6273,7 @@
 溏 th2ug
 瑭 th2w
 帑 th3j
+镋 th3jd
 倘 th3r
 傥 th3rd
 埫 th3t
@@ -6990,6 +7005,7 @@
 痄 va4b
 炸 va4h
 蚱 va4i
+霅 va4iy
 咤 va4k
 吒 va4k.
 栅 va4m
@@ -7419,6 +7435,7 @@
 蛛 vu1i
 铢 vu1j
 株 vu1m
+橥 vu1mq
 槠 vu1my
 猪 vu1q
 侏 vu1r
@@ -7890,6 +7907,7 @@
 淅 xi1um
 浠 xi1up
 汐 xi1ut
+嶲 xi1uw
 饻 xi1uy
 奚 xi1v
 舾 xi1vk
@@ -8106,6 +8124,7 @@
 咺 xr1kg
 嬛 xr1n
 暄 xr1r
+儇 xr1rw
 禤 xr1s
 瑄 xr1w
 愃 xr1x
@@ -8185,6 +8204,7 @@
 𬣙 xu1yy
 徐 xu2t
 栩 xu3m
+糈 xu3mr
 冔 xu3r
 浒 xu3u
 珝 xu3w
@@ -8676,6 +8696,7 @@
 嬟 yi4nh
 㚤 yi4ni
 㛕 yi4nk
+鹝 yi4nl
 㜋 yi4nm
 嫕 yi4no
 妷 yi4nu
@@ -9017,6 +9038,7 @@
 胤 yn4r
 饮 yn4u
 窨 yn4x
+慭 yn4xq
 䲟 yn4y
 哟 yo1k
 唷 yo1kr
@@ -9390,6 +9412,7 @@
 嗞 zi1kd
 吱 zi1kv
 粢 zi1m
+鼒 zi1mc
 姿 zi1n
 龇 zi1nc
 髭 zi1p

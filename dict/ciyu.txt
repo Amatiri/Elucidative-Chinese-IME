@@ -276,6 +276,8 @@
 · d.d
 、 d.p
 定制 d;vi
+定型 d;x;
+定性 d;x;4
 定义 d;yi
 订阅 d;yt
 达到 dadk
@@ -839,6 +841,7 @@
 回来 hvll
 会晤 hvwu
 挥舞 hvwu3
+回应 hvy;
 会议 hvyi
 回忆 hvyi4
 会员 hvyr
@@ -848,6 +851,7 @@
 话说 hwuo
 化学 hwxt
 华夏 hwxw
+坏事 hyui
 黑龙江 hzlsj
 ɑ iaa
 差不多 iabud
@@ -980,6 +984,8 @@
 境遇 j;yu4
 脚本 jcbf
 教材 jccl2
+焦点 jcdm
+交点 jcdm3
 角度 jcdu
 交互 jchu
 教科书 jckeu
@@ -1341,6 +1347,7 @@
 路人 lurf
 录入 luru
 路线 luxm
+露营 luy;
 列表 lxbc
 趔趄 lxqx
 滤波器 lyboq
@@ -2120,6 +2127,9 @@
 实践 uijm4z
 世界 uijx
 时刻 uike
+失灵 uil;
+适龄 uil;2
+时令 uil;4
 实力 uili
 室内 uinz4
 视频 uipn
@@ -2780,6 +2790,7 @@
 一旦 yidj
 一点 yidm
 以后 yihb
+议程 yiig2
 异常 yiih
 遗产 yiij
 遗传 yiir

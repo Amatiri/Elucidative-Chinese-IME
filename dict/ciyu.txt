@@ -275,6 +275,7 @@
 ， d.b
 · d.d
 、 d.p
+定时 d;ui
 定制 d;vi
 定型 d;x;
 定性 d;x;4
@@ -317,6 +318,8 @@
 地方 difh
 提防 difh2
 地府 difu3
+低产 diij
+地产 diij3
 地理 dili3
 第二 dior4
 地盘 dipj
@@ -377,6 +380,7 @@
 电梯 dmti
 电视 dmui4
 电视机 dmuij
+电位 dmwz
 电影 dmy;
 电影院 dmy;y
 典雅 dmya
@@ -537,6 +541,9 @@
 付钱 fuqm2
 父亲 fuqn1
 芙蓉 furs
+腐蚀 fuui2
+俯视 fuui4
+服饰 fuui4u
 复制 fuvi
 赋值 fuvi2
 福祉 fuvi3
@@ -697,6 +704,7 @@
 功力 gsli44
 公历 gsli4c
 公立 gsli4d
+功劳 gslk
 公民 gsmn
 功能 gsng
 公平 gsp;
@@ -2804,6 +2812,7 @@
 以前 yiqm2
 意思 yisi0
 伊斯兰 yisil
+依托 yito1
 意图 yitu2
 以上 yiuh
 意识 yiui2y
@@ -2977,6 +2986,7 @@
 總統 zsts.
 总之 zsvi
 组词 zuci
+足够 zugb
 组合 zuhe
 组成 zuig
 组织 zuvi

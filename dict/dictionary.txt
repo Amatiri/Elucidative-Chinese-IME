@@ -50,6 +50,7 @@
 飙 bc1f
 飑 bc1fl
 彪 bc1h
+熛 bc1hp
 镖 bc1j
 镳 bc1jl
 幖 bc1jp
@@ -2367,9 +2368,11 @@
 埕 ig2tk
 塍 ig2ty
 澄 ig2u
+澂 ig2uu
 珹 ig2w
 珵 ig2wk
 惩 ig2x
+憕 ig2xd
 诚 ig2y
 裎 ig2yk
 酲 ig2yw
@@ -2884,6 +2887,7 @@
 间 jm1m
 监 jm1mi
 奸 jm1n
+鹣 jm1nd
 犍 jm1nj
 肩 jm1r
 缄 jm1s
@@ -2912,6 +2916,7 @@
 謇 jm3y
 谫 jm3yd
 裥 jm3ym
+翦 jm3yq
 简 jm3z
 蹇 jm3zb
 趼 jm3zk
@@ -3111,6 +3116,7 @@
 砄 jt2sg
 掘 jt2u
 撅 jt2uc
+㵐 jt2ud
 抉 jt2ug
 攫 jt2uk
 崛 jt2uq
@@ -3307,6 +3313,7 @@
 玠 jx4w
 悈 jx4x
 诫 jx4y
+褯 jx4yx
 价 jx0r
 茎 j;1c
 菁 j;1cq
@@ -3337,6 +3344,7 @@
 儆 j;3ru
 汫 j;3u
 璟 j;3w
+璥 j;3wu
 憬 j;3x
 警 j;3y
 净 j;4b
@@ -3667,6 +3675,7 @@
 嘹 lc2k
 橑 lc2m
 鹩 lc2n
+嫽 lc2nx
 聊 lc2o
 獠 lc2q
 僚 lc2r
@@ -3951,9 +3960,11 @@
 𬭸 ln2j
 啉 ln2k
 林 ln2m
+𬴊 ln2mm
 磷 ln2s
 淋 ln2u
 㵉 ln2u.u
+潾 ln2ui
 嶙 ln2um
 琳 ln2w
 璘 ln2wm
@@ -4033,6 +4044,7 @@
 浏 lq2ud
 馏 lq2ut
 琉 lq2w
+瑬 lq2wu
 锍 lq3j
 柳 lq3m
 绺 lq3s
@@ -4108,6 +4120,7 @@
 虏 lu3l
 橹 lu3m
 掳 lu3u
+澛 lu3uy
 鲁 lu3y
 陆 lu4b
 赂 lu4bg
@@ -5097,6 +5110,7 @@
 耙 pa2n
 钯 pa2n.j
 扒 pa2u
+潖 pa2uw
 爬 pa2v
 琶 pa2w
 筢 pa2z
@@ -5326,6 +5340,7 @@
 噗 pu1ky
 仆 pu1r
 扑 pu1u
+潽 pu1ur
 葡 pu2c
 蒱 pu2cb
 莆 pu2cf
@@ -5975,6 +5990,7 @@
 靸 sa3g
 洒 sa3u
 撒 sa3uu
+潵 sa3uy
 卅 sa44
 萨 sa4c
 飒 sa4d
@@ -7964,6 +7980,7 @@
 锨 xm1j
 铦 xm1jk
 籼 xm1m
+𬸣 xm1n
 氙 xm1q
 仙 xm1r
 纤 xm1s
@@ -8129,6 +8146,7 @@
 瑄 xr1w
 愃 xr1x
 谖 xr1y
+𫍽 xr1yk
 翾 xr1yw
 痃 xr2b
 玄 xr2d
@@ -9290,6 +9308,7 @@
 浴 yu4u
 峪 yu4ug
 滪 yu4ui
+潏 yu4um
 淯 yu4ur
 饫 yu4uy
 愈 yu4x
@@ -9299,6 +9318,7 @@
 谕 yu4yr
 语 yu4yw
 遇 yu4z
+遹 yu4zm
 英 y;1c
 罂 y;1f
 䓨 y;1fc

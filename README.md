@@ -1,5 +1,7 @@
 # 解书音形程序使用
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 ## **一、文件架构**
 
 **当前版本**: 发布版本`v0.6.6`, 开发版本`v0.6.7-beta`, 本README按最新开发内容实时更新。

@@ -1098,6 +1098,7 @@
 坟 ff2t
 汾 ff2u
 𣸣 ff2ub
+豮 ff2uh
 粉 ff3m
 分 ff4d
 粪 ff4m
@@ -2054,6 +2055,7 @@
 换 hr4u
 涣 hr4ud
 豢 hr4uf
+擐 hr4uk
 浣 hr4uw
 漶 hr4ux
 患 hr4x
@@ -2184,6 +2186,7 @@
 喙 hv4k
 哕 hv4ks
 桧 hv4m
+橞 hv4mx
 会 hv4r
 會 hv4r.
 晦 hv4rm
@@ -4128,6 +4131,7 @@
 辂 lu4cg
 菉 lu4ci
 蓼 lu4cy
+蕗 lu4cz
 鹿 lu4g
 戮 lu4gy
 稑 lu4h
@@ -5571,6 +5575,7 @@
 槭 qi4m
 砌 qi4s
 碶 qi4sd
+磜 qi4sj
 碛 qi4sz
 汽 qi4u
 泣 qi4ul
@@ -6494,6 +6499,7 @@
 桐 ts2m
 彤 ts2md
 瞳 ts2ml
+橦 ts2mt
 佟 ts2r
 曈 ts2rd
 侗 ts2rk
@@ -8227,6 +8233,7 @@
 浒 xu3u
 珝 xu3w
 许 xu3y
+醑 xu3yr
 诩 xu3yy
 蓄 xu4c
 序 xu4g
@@ -8299,6 +8306,7 @@
 血 xx32
 写 xx3d
 薤 xx4c
+薢 xx4ck
 廨 xx4g
 蟹 xx4i
 卸 xx4j
@@ -8896,6 +8904,7 @@
 严 yj27
 芫 yj2c
 炎 yj2h
+虤 yj2hh
 颜 yj2i
 蜒 yj2ij
 延 yj2j
@@ -9374,6 +9383,7 @@
 砸 za2s
 咋 za3k
 邹 zb1b
+鄹 zb1bj
 陬 zb1bq
 驺 zb1m
 诹 zb1y

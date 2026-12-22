@@ -10,6 +10,7 @@
   3. 格式化：每行改写为「汉字 空格 音码」，音码由 manager.batch_entry 的转换逻辑产生。
 
 路径均由 config.DATA_FILE 推导（与 manager.batch_entry.PENDING_FILE 同目录）。
+两张待录入表不存在时，先自动创建同名空文件，再按既有空表流程处理。
 
 用法：
     python agent_workspace/sync_pending_pinyin.py           # 出报告后交互询问是否写回
@@ -34,7 +35,7 @@ if PROJECT_ROOT not in sys.path:
     sys.path.insert(0, PROJECT_ROOT)
 
 import config
-from manager.batch_entry import extract_chinese, hanzi_to_abc, pinyin_to_abc
+from manager.batch_entry import extract_chinese, hanzi_to_abc, pinyin_to_abc, ensure_pending_files
 
 DICT_DIR = os.path.dirname(config.DATA_FILE)
 PENDING_FILE = os.path.join(DICT_DIR, "待录入.txt")
@@ -112,7 +113,11 @@ def to_tone3(value):
 
 
 def sync(write=False):
-    """审查 → 排序 → 音码化，返回最终 [(汉字, 音码), ...]；write=True 时写回辅表。"""
+    """审查 → 排序 → 音码化，返回最终 [(汉字, 音码), ...]；write=True 时写回辅表。
+
+    两张待录入表缺失时先自动创建空文件。
+    """
+    ensure_pending_files()
     main_chars = read_main_chars()
     aux_entries = read_aux_entries()
     main_set = set(main_chars)

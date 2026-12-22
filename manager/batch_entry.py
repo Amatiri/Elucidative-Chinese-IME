@@ -17,6 +17,22 @@ _AUX_CODE_RE = re.compile(r"[a-z][a-z;][0-9]")
 BATCH_SIZE = 10
 
 
+def ensure_pending_files():
+    """确保两张待录入表存在；仅补建缺失文件，不改写已有内容。"""
+    for path in (PENDING_FILE, PENDING_PINYIN_FILE):
+        if os.path.exists(path):
+            continue
+        try:
+            with open(path, "x", encoding="utf-8", newline=""):
+                pass
+        except FileExistsError:
+            # 检查后若另一进程已补建，同样保留其内容。
+            continue
+        except OSError as exc:
+            raise OSError(f"无法创建待录入表 {path}：{exc}") from exc
+        print(f"已创建空待录入表：{path}")
+
+
 class PendingTableStatus(NamedTuple):
     """待录入主辅表的只读检查结果。"""
     pending_entries: list
@@ -297,7 +313,9 @@ def load_pending_entries():
     与 generate_pending_list 的区别：不再用 pypinyin 生成音码；
     已录入码表的条目直接跳过，取前 BATCH_SIZE 条。
     返回 (待录入列表, 条目数, 完整词典)；条目数仍为本次实际加载的条数。
+    两张待录入表缺失时先自动创建空文件。
     """
+    ensure_pending_files()
     status = inspect_pending_tables()
     for message in status.warnings:
         print(message)
@@ -348,7 +366,7 @@ def _ask_run_pending_sync():
 def _prompt_add_pending_chars():
     """条目为 0 时，一次性读取汉字并追加到主表；不执行录入。"""
     try:
-        raw = input("请一次性输入要补充到 待录入.txt 的批量汉字（直接回车取消）: ")
+        raw = input("待录入拼音表为空或均已录入，可批量补录汉字: ")
     except (EOFError, KeyboardInterrupt):
         print("\n未补充汉字。")
         return False
@@ -385,7 +403,9 @@ def prepare_pending_txt_entry():
 
     返回 (本次待录列表, 条数, 完整词典)；需要先补字或同步时返回 None，
     调用方回到输入提示，不执行录入。
+    两张待录入表缺失时先自动创建空文件。
     """
+    ensure_pending_files()
     status = inspect_pending_tables()
     for message in status.warnings:
         print(message)
@@ -405,8 +425,6 @@ def prepare_pending_txt_entry():
 
     total = len(status.pending_entries)
     if total == 0:
-        print("待录入拼音表当前可录入条目为 0 条（表为空或均已录入）。")
-        print("可以一次性输入批量汉字补充到 待录入.txt；本次不会执行录入。")
         if _prompt_add_pending_chars():
             print("需先运行一遍 sync_pending_pinyin.py 生成/对齐待录入_拼音.txt 后再录入。")
             _ask_run_pending_sync()
@@ -579,7 +597,9 @@ def sync_pending_file(from_table=False):
     from_table=True（批量录入输入 txt 时）：音码以 待录入_拼音.txt 为权威，
     一次确认后同时删减主表（按字）与辅表（按行），不受 pypinyin 多余异读影响。
     from_table=False：保留原先基于 pypinyin 全读音的判定（防御性回退）。
+    两张待录入表缺失时先自动创建空文件。
     """
+    ensure_pending_files()
     existing, _ = load_dictionary()
     if not from_table:
         _sync_pending_file_legacy(existing)

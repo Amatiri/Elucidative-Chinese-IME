@@ -230,6 +230,8 @@
 𥫗 bzr
 𧾷 bzu
 辶 bzv
+被窝 bzwo
+被我 bzwo3
 擦肩而过 cajmorg cjog
 策略 celt
 测试 ceu
@@ -758,6 +760,8 @@
 归属 gvuu
 桂树 gvuu4
 贵州 gvvb
+诡异 gvyi
+归一 gvyi1
 规则 gvze
 恭喜发财 gxfc gsxifac
 ξ gxi
@@ -1342,6 +1346,7 @@
 流程 lqig
 浏览 lqlj
 流通 lqts
+留神 lquf
 流转 lqvr
 流亡 lqwh
 流行 lqx;
@@ -1648,6 +1653,8 @@
 取到 qudk4
 驱动 quds
 区分 quff
+驱赶 qugj
+躯干 qugj4
 区间 qujm1
 取决 qujt
 取决于 qujty
@@ -1894,6 +1901,7 @@
 素材 sucl
 诉求 suqq
 随便 svbm
+随后 svhb
 随机 svji
 虽然 svrj
 随时 svui
@@ -2427,6 +2435,7 @@
 ⿰ vr.
 转换 vrhr
 转化 vrhw
+传记 vrji
 赚钱 vrqm
 ⿲ vrr.
 转向 vrxd
@@ -2741,6 +2750,7 @@
 下午 xwwu
 下限 xwxm4
 下载 xwzl
+斜边 xxbm
 歇斯底里 xxsidil
 协调 xxtc
 协同 xxts
@@ -2767,6 +2777,7 @@
 友好 ybhk
 优化 ybhw
 油画 ybhw4
+幽静 ybj;
 游乐园 ybley
 有利于 ybliy
 又双叒叕 ybudrov
@@ -2827,6 +2838,7 @@
 依稀 yixi
 以下 yixw
 一些 yixx
+一应俱全 yiy;juq yyjq
 一样 yiyh
 意义 yiyi44
 医院 yiyr

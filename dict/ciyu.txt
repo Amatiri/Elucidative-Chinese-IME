@@ -323,6 +323,7 @@
 低产 diij
 地产 diij3
 地理 dili3
+堤岸 dioj
 第二 dior4
 地盘 dipj
 底盘 dipj2
@@ -538,6 +539,7 @@
 腐臭 fuib4
 福建 fujm
 副码 fuma3s
+浮萍 fup;
 富强 fuqd
 肤浅 fuqm
 付钱 fuqm2
@@ -1469,6 +1471,7 @@
 那些 naxx
 哪些 naxx1
 那样 nayh
+酿造 ndzk
 能够 nggb
 尼龙 nils
 你说得对 niuodedv
@@ -2813,6 +2816,8 @@
 异常 yiih
 遗产 yiij
 遗传 yiir
+移除 yiiu
+溢出 yiiu1
 已经 yij yij;
 意境 yij;4
 以及 yiji
@@ -2890,6 +2895,7 @@
 运动 ypds
 运河 yphe
 蕴含 yphj
+酝酿 ypnd
 云南 ypnj
 运输 ypuu
 韵味 ypwz

@@ -12,7 +12,7 @@
 
 ### 前置条件
 
-1. 已安装任一 librime 发行版：Windows 用 [小狼毫 Weasel](https://rime.im/)，安卓用 [同文 Trime](https://github.com/osfans/trime) v3.3.x；
+1. 已安装任一 librime 发行版：Windows 用 [小狼毫 Weasel](https://rime.im/)（0.17.x 与 0.18.0 均可），安卓用 [同文 Trime](https://github.com/osfans/trime) v3.3.x；
    
    并知道自己的**RIME 用户资料夹**（小狼毫：托盘菜单「用户资料夹」；安卓：APP 菜单→配置→用户文件夹）。
 

@@ -416,6 +416,7 @@
 鐾 bz4jx
 贝 bz4m
 棓 bz4mk
+糒 bz4m;
 狈 bz4q
 背 bz4r
 倍 bz4rk
@@ -791,6 +792,7 @@
 谛 di4y
 第 di4z
 递 di4zd
+踶 di4zu
 丹 dj14
 单 dj15
 單 dj15.
@@ -1789,11 +1791,13 @@
 慌 hd1x
 黄 hd2b
 黃 hd2b.
+癀 hd2bb
 隍 hd2bw
 煌 hd2h
 蝗 hd2i
 蟥 hd2ib
 凰 hd2j
+𨱑 hd2jb
 锽 hd2jw
 喤 hd2k
 媓 hd2n
@@ -2651,6 +2655,7 @@
 艽 jc1cj
 交 jc1d
 焦 jc1h
+燋 jc1hh
 蛟 jc1i
 骄 jc1m
 椒 jc1mu
@@ -2843,6 +2848,7 @@
 荠 ji4cw
 剂 ji4d
 季 ji4h
+穄 ji4hs
 稷 ji4ht
 霁 ji4i
 既 ji4j
@@ -2901,6 +2907,7 @@
 尖 jm1x
 鲣 jm1y
 笺 jm1z
+篯 jm1zq
 柬 jm36
 减 jm3b
 茧 jm3c
@@ -4043,6 +4050,7 @@
 鹠 lq2n
 硫 lq2s
 留 lq2t
+疁 lq2ty
 流 lq2u
 浏 lq2ud
 馏 lq2ut
@@ -5546,6 +5554,7 @@
 琦 qi2wd
 愭 qi2x
 鳍 qi2y
+鲯 qi2yb
 鮨 qi2y;
 跂 qi2z
 芑 qi3c
@@ -5702,6 +5711,7 @@
 裘 qq2y
 訄 qq2yj
 遒 qq2z
+鼽 qq2zj
 逑 qq2zq
 糗 qq3m
 𨟠 qr1b
@@ -6283,6 +6293,7 @@
 䣘 th2bt
 唐 th2g
 螳 th2i
+螗 th2ig
 镗 th2j
 糖 th2m
 樘 th2mt
@@ -6685,6 +6696,7 @@
 屾 uf1uu
 珅 uf1w
 诜 uf1y
+鲹 uf1ys
 𬬹 uf2j
 榊 uf2m
 什 uf2r
@@ -6754,6 +6766,7 @@
 浉 ui1ur
 诗 ui1y
 詩 ui1y.
+鲺 ui1yi
 酾 ui1yl
 𫚕 ui1yr
 十 ui25
@@ -6876,6 +6889,7 @@
 墡 uj4tk
 擅 uj4u
 汕 uj4uu
+嶦 uj4uv
 讪 uj4y
 鳝 uj4yk
 鞘 uk1g
@@ -7322,6 +7336,7 @@
 瞻 vj1my
 鹯 vj1n
 沾 vj1u
+𫗴 vj1ud
 詹 vj1y
 谵 vj1yy
 斩 vj3c
@@ -7409,6 +7424,7 @@
 屯 vp19
 肫 vp1r
 圫 vp1t
+衠 vp1tb
 窀 vp1x
 谆 vp1y
 准 vp3b
@@ -7887,6 +7903,7 @@
 熺 xi1hk
 熹 xi1hu
 熄 xi1hx
+熻 xi1hy
 蜥 xi1i
 蟋 xi1ix
 螅 xi1iz
@@ -7916,6 +7933,7 @@
 膝 xi1rm
 晞 xi1rp
 腊 xi1rr
+暿 xi1ru
 傒 xi1rv
 俙 xi1rx
 犀 xi1s
@@ -9387,6 +9405,7 @@
 陬 zb1bq
 驺 zb1m
 诹 zb1y
+鲰 zb1yq
 走 zb3t
 搊 zb3u
 奏 zb4i
@@ -9504,6 +9523,7 @@
 慥 zk4x
 造 zk4z
 躁 zk4zm
+簉 zk4zz
 灾 zl1b
 災 zl1b.
 哉 zl1k

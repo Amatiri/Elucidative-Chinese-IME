@@ -827,6 +827,7 @@
 澹 dj4uv
 疍 dj4v
 惮 dj4x
+憺 dj4xv
 诞 dj4y
 刀 dk14
 叨 dk1k
@@ -1864,6 +1865,7 @@
 壑 he4t
 垎 he4tg
 褐 he4y
+翯 he4yg
 痕 hf2b
 拫 hf2u
 狠 hf3q
@@ -2046,7 +2048,9 @@
 垸 hr2t
 洹 hr2u
 峘 hr2ug
+澴 hr2uw
 环 hr2w
+𤩽 hr2wx
 还 hr2z
 㬊 hr3r
 缓 hr3s
@@ -2089,6 +2093,7 @@
 洪 hs2u
 泓 hs2ug
 玒 hs2w
+黉 hs2x
 翃 hs2y
 哄 hs3k
 唝 hs3kg
@@ -2617,6 +2622,7 @@
 储 iu3r
 础 iu3s
 处 iu3u
+濋 iu3ul
 褚 iu3y
 亍 iu41
 豖 iu44
@@ -2631,6 +2637,7 @@
 搐 iu4ut
 琡 iu4w
 怵 iu4x
+憷 iu4xl
 吹 iv1k
 炊 iv1q
 垂 iv29
@@ -2823,6 +2830,7 @@
 急 ji2x
 籍 ji2z
 笈 ji2zj
+蹐 ji2zr
 己 ji31
 几 ji32
 戟 ji3g
@@ -3209,6 +3217,7 @@
 倨 ju4rs
 屦 ju4s
 据 ju4u
+澽 ju4uh
 岠 ju4uj
 拒 ju4uo
 聚 ju4v
@@ -3590,6 +3599,7 @@
 喹 kv2k
 睽 kv2m
 骙 kv2mg
+櫆 kv2mv
 暌 kv2r
 揆 kv2u
 夔 kv2ud
@@ -3799,6 +3809,7 @@
 璃 li2w
 罹 li2ww
 鲡 li2y
+醨 li2yd
 篱 li2z
 里 li35
 蠡 li3i
@@ -3970,6 +3981,7 @@
 𬭸 ln2j
 啉 ln2k
 林 ln2m
+瞵 ln2mi
 𬴊 ln2mm
 磷 ln2s
 淋 ln2u
@@ -5246,6 +5258,7 @@
 屁 pi4s
 埤 pi4t
 淠 pi4u
+澼 pi4ux
 甓 pi4w
 辟 pi4x
 譬 pi4y
@@ -5259,6 +5272,7 @@
 槃 pj2mb
 胖 pj2r
 磐 pj2s
+磻 pj2st
 蹒 pj2z
 判 pj4d
 叛 pj4k
@@ -6034,6 +6048,7 @@
 塞 se4t
 涩 se4u
 瑟 se4w
+璱 se4ww
 森 sf1m
 僧 sg1r
 丧 sh19
@@ -7818,6 +7833,7 @@
 肖 xc1h
 虓 xc1hj
 霄 xc1i
+蟏 xc1ic
 蛸 xc1ih
 销 xc1j
 嚣 xc1k
@@ -8541,6 +8557,7 @@
 依 yi1r
 伊 yi1ry
 祎 yi1s
+繄 yi1sp
 壹 yi1u
 揖 yi1uk
 漪 yi1uq
@@ -8796,6 +8813,7 @@
 绎 yi4sk
 䄁 yi4su
 𥜃 yi4sw
+𫄷 yi4sx
 役 yi4t
 𢓀 yi4ti
 㡫 yi4tl
@@ -9177,6 +9195,7 @@
 壅 ys1t
 墉 ys1tg
 拥 ys1u
+澭 ys1ud
 饔 ys1uw
 雍 ys1w
 慵 ys1x
@@ -9307,6 +9326,7 @@
 尉 yu4cs.u
 豫 yu4d
 煜 yu4h
+燏 yu4hm
 燠 yu4ho
 熨 yu4hw
 预 yu4i

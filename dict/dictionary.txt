@@ -60,6 +60,7 @@
 骠 bc1mp
 杓 bc1mu
 膘 bc1r
+儦 bc1rl
 瀌 bc1u
 婊 bc3n
 表 bc3q
@@ -1174,6 +1175,7 @@
 燔 fj2ht
 凡 fj2j
 钒 fj2jj
+𫔍 fj2jt
 𬸪 fj2n
 繁 fj2s
 矾 fj2sj
@@ -1918,6 +1920,7 @@
 琀 hj2wk
 蔊 hj3c
 喊 hj3k
+㘎 hj3km
 阚 hj3m
 罕 hj3w
 菡 hj4c
@@ -2260,6 +2263,7 @@
 苴 ia2cq
 茬 ia2cz
 查 ia2m
+檫 ia2mb
 槎 ia2mh
 𥻗 ia2mm
 猹 ia2q
@@ -2413,6 +2417,7 @@
 场 ih2t
 徜 ih2tu
 裳 ih2y
+鲿 ih2yh
 厂 ih37
 𠂆 ih37.p
 𬬮 ih3j
@@ -2890,6 +2895,7 @@
 鲫 ji4yj
 鲚 ji4yq
 计 ji4ys
+𬶨 ji4yw
 迹 ji4z
 跽 ji4zx
 戋 jm17
@@ -3114,7 +3120,8 @@
 镢 jt2j
 䦆 jt2jk
 钁 jt2jk.
-鐍 jt2jm
+𫔎 jt2jm
+鐍 jt2jm.
 嚼 jt2k
 觖 jt2kg
 噱 jt2kh
@@ -3578,6 +3585,7 @@
 枯 ku1m
 矻 ku1s
 窟 ku1x
+朏 ku1y
 苦 ku3c
 楛 ku3m
 库 ku4g
@@ -3892,6 +3900,7 @@
 澜 lj2um
 斓 lj2w
 褴 lj2y
+襕 lj2yj
 谰 lj2ym
 篮 lj2z
 览 lj3j
@@ -4174,6 +4183,7 @@
 璐 lu4w
 琭 lu4wi
 路 lu4z
+簏 lu4zg
 逯 lu4zi
 箓 lu4zu
 氇 lu0m
@@ -4237,6 +4247,7 @@
 耒 lz36
 癗 lz3b
 蕾 lz3c
+藟 lz3ct
 儡 lz3r
 累 lz3s
 磊 lz3ss
@@ -4550,6 +4561,7 @@
 摸 mo1u
 无 mo24.u
 蘑 mo2c
+藦 mo2cu
 模 mo2m
 嬷 mo2n
 嫫 mo2nc
@@ -5747,6 +5759,7 @@
 拳 qr2u
 瑔 qr2w
 诠 qr2y
+鳈 qr2yb
 醛 qr2yc
 筌 qr2z
 犬 qr36
@@ -5988,6 +6001,7 @@
 铷 ru2j
 嚅 ru2k
 如 ru2n
+嬬 ru2nx
 儒 ru2r
 濡 ru2u
 襦 ru2y
@@ -6225,6 +6239,7 @@
 𫟦 sv4c
 旞 sv4f
 穗 sv4h
+穟 sv4hd
 燧 sv4hz
 𬭼 sv4j
 碎 sv4s
@@ -6234,6 +6249,7 @@
 璲 sv4w
 邃 sv4x
 谇 sv4y
+襚 sv4yz
 遂 sv4z
 他 ta1r
 它 ta1b
@@ -6518,6 +6534,7 @@
 茼 ts2c
 童 ts2d
 烔 ts2h
+穜 ts2hl
 铜 ts2j
 同 ts2k
 仝 ts2k.
@@ -7813,6 +7830,7 @@
 蔚 wz4cc
 煟 wz4h
 霨 wz4i
+螱 wz4ic
 味 wz4k
 喂 wz4kt
 猬 wz4q
@@ -7991,6 +8009,7 @@
 葸 xi3c
 蓰 xi3ct
 铣 xi3j
+𬭳 xi3jk
 喜 xi3k
 枲 xi3m
 禧 xi3s
@@ -8254,6 +8273,7 @@
 胥 xu1r
 旴 xu1ry
 砉 xu1s
+𦈡 xu1si
 墟 xu1t
 圩 xu1t.y
 魆 xu1v
@@ -8588,6 +8608,7 @@
 怡 yi2x
 诒 yi2y
 遗 yi2z
+簃 yi2zh
 迤 yi2zr
 已 yi31
 以 yi32

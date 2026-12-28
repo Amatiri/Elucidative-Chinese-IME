@@ -195,6 +195,7 @@
 部首 buub3
 部署 buuu3
 氵 buv
+步骤 buvb
 氺 buvd
 攵 buw
 不闻 buwf2
@@ -2015,6 +2016,15 @@
 痛苦 tsku
 通透 tstb
 同时 tsui
+〡 tsv1
+〢 tsv2
+〣 tsv3
+〤 tsv4
+〥 tsv5
+〦 tsv6
+〧 tsv7
+〨 tsv8
+〩 tsv9
 通知 tsvi
 统治 tsvi4
 同志 tsvi4x

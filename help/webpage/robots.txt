@@ -1,0 +1,23 @@
+# Default: allow search engines and other compliant crawlers.
+User-agent: *
+Allow: /
+
+# Anthropic training crawler (explicit group takes priority over general settings).
+User-agent: ClaudeBot
+Disallow: /
+
+# Other Anthropic crawlers and legacy tokens named in LICENSE Section 2(a)(iii).
+User-agent: Claude-SearchBot
+User-agent: Claude-Web
+User-agent: anthropic-ai
+Disallow: /
+
+# Anthropic user-triggered fetcher and hosted agentic browser token.
+User-agent: Claude-User
+User-agent: Claude-Agent
+Disallow: /
+
+# AI training preference signal (IETF draft-kelley-aipref-training-preference-signal).
+# Policy token only: expresses opt-out from AI training, does not block crawling.
+User-agent: __usage_ai-training
+Disallow: /

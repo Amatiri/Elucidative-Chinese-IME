@@ -184,6 +184,7 @@
 部分 buff
 补偿 buih
 补充 buis
+不经意 buj;y
 部件 bujm
 不仅 bujn
 布局 buju
@@ -1185,6 +1186,7 @@
 拒绝 jujt
 距离 juli
 居民 jumn
+举起 juqi
 居然 jurj
 锦上添花 juth jnuhtmh
 具体 juti
@@ -1535,6 +1537,7 @@
 棚户 pghu4
 棚屋 pgwu
 朋友 pgyb
+旁观 phgr
 疲惫 pibz
 披风 pifg1
 皮肤 pifu

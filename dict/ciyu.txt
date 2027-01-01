@@ -1094,6 +1094,8 @@
 基因 jiyn
 给予 jiyu
 基于 jiyu2
+觊觎 jiyu2j
+机遇 jiyu4
 犄角旮旯 jjgl jijcgal
 季姬击鸡记 jjjjj
 检测 jmce
@@ -1346,6 +1348,8 @@
 联系 lmxi
 练习 lmxi2
 连续 lmxu
+临近 lnjn
+邻近 lnjn4
 邻居 lnju
 琳琅满目 lnlhmjm llmm
 吝啬 lnse
@@ -1508,6 +1512,8 @@
 俄罗斯 oelos
 额外 oewl
 昂贵 ohgv
+案牍 ojdu2
+暗度陈仓 ojduifc odic
 暗黄 ojhd
 安徽 ojhv
 安居乐业 ojjuley
@@ -2247,6 +2253,7 @@
 数据库 uujuk
 数量 uuld
 疏理 uuli3
+熟练 uulm
 数列 uulx
 鼠目寸光 uumucpg umcg
 枢纽 uunq

@@ -4,13 +4,13 @@
 
 ## **一、文件架构**
 
-**当前版本**: 发布版本`v0.6.6`, 开发版本`v0.6.7-beta`, 本README按最新开发内容实时更新。
+**当前版本**: 发布版本`v0.6.7`, 本README按最新开发内容实时更新。
 
 **依赖库安装**:`pip install pypinyin keyboard pyperclip pywin32`, `gh repo clone Amatiri/Elucidative-Chinese-IME`。所有文件需放在同一目录下。
 
 **运行**:管理工具: main.py。输入法前端:ime.py。main.py可以运行输入法前端和整理工具,建议以管理工具为主要运行项。
 
-**其他**:帮助文档:help/。码表:dict/。功能模块包:manager/。文件路径与常量配置:config.py(单击安装依赖库)。agent工作区:agent_workspace/(一些辅助工具)。[移动端web演示](mobile/README.md):mobile/。[迁移rime](migrate_to_rime/README.md):migrate_to_rime/, 使用rime_export.py。辅助码接入[水杉](https://msime.app/)：[help/水杉辅助码转换.md](help/水杉辅助码转换.md)。
+**其他**:帮助文档:help/。码表:dict/。功能模块包:manager/。文件路径与常量配置:config.py(单击安装依赖库)。agent工作区:agent_workspace/(一些辅助工具)。[移动端web演示](mobile/README.md):mobile/。[迁移rime](migrate_to_rime/README.md):migrate_to_rime/（Release 附 RIME 安装包解压即用，或用 rime_export.py 导出）。辅助码接入[水杉](https://msime.app/)：[help/水杉辅助码转换.md](help/水杉辅助码转换.md)。
 
 **官网**:[解书音形 · 知音辨形，高效输入](https://amatiri.github.io/Elucidative-Chinese-IME/)
 

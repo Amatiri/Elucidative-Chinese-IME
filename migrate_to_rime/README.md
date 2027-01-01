@@ -10,6 +10,12 @@
 
 ## 一、部署方法
 
+> **免脚本快速部署**：v0.6.7 起可直接在
+> [GitHub Releases](https://github.com/Amatiri/Elucidative-Chinese-IME/releases/latest)
+> 下载 `Elucidative_Chinese_IME_for_RIME.zip`（见下文「已发布」），解压到 RIME 用户资料夹后
+> 「重新部署」并勾选/切换「解书音形」即可，无需安装 Python 或克隆本仓库。
+> 下方「前置条件」与导出命令适用于从仓库真源自行导出的场景。
+
 ### 前置条件
 
 1. 已安装任一 librime 发行版：Windows 用 [小狼毫 Weasel](https://rime.im/)（0.17.x 与 0.18.0 均可），安卓用 [同文 Trime](https://github.com/osfans/trime) v3.3.x；
@@ -84,11 +90,14 @@ lua\data\jieshu_ciyu.txt        # 词表真源逐字节拷贝
 - **其他参数**：`--single`（只出单字）、`--skip-config`（只更新词典与 Lua 数据）、
   `--version <串>`（词典 version 字段）、`--target <路径>`（临时指定资料夹，不写回 config）。
 
-### 发布计划
+### 已发布
 
-计划在 **0.6.7 正式发布**时把导出产物（`jieshu.schema.yaml` + `jieshu.dict.yaml` + `lua/` +
-`weasel.custom.yaml` + `trime.custom.yaml`）打包进 GitHub Release，用户解压到自己的 RIME
-用户资料夹即可生效，无需运行导出脚本（打包时排除 `*.bak`）。
+自 **v0.6.7** 起，GitHub Release 已附带打包好的 RIME 安装包
+[`Elucidative_Chinese_IME_for_RIME.zip`](https://github.com/Amatiri/Elucidative-Chinese-IME/releases/latest)，
+用户解压到自己的 RIME 用户资料夹即可生效，无需运行导出脚本（Windows 小狼毫另需在小狼毫
+「输入法设定」中勾选「解书音形」；安卓同文在「重新部署」后于方案选单切换到「解书音形」）。
+安装包内含全部导出产物（`jieshu.schema.yaml` + `jieshu.dict.yaml` + `lua/`（含 `lua/data/`
+两份码表副本）+ `weasel.custom.yaml` + `trime.custom.yaml`），打包时已排除 `*.bak`。
 
 ---
 
